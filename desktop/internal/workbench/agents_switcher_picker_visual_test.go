@@ -100,3 +100,66 @@ func TestVisualAgentSwitcherAndPickerSingularCounts(t *testing.T) {
 		})
 	}
 }
+
+// Both headers are visible even with just one conversation, docked in the editor.
+func TestVisualAgentSwitcherAnchors(t *testing.T) {
+	out := os.Getenv("LITHE_VISUAL_OUTPUT_DIR")
+	if out == "" {
+		t.Skip("set LITHE_VISUAL_OUTPUT_DIR")
+	}
+	if err := os.MkdirAll(out, 0755); err != nil {
+		t.Fatal(err)
+	}
+	for _, look := range []struct{ theme, language string }{{"dark", "zh-Hans"}, {"light", "en"}} {
+		t.Run(look.theme+"-"+look.language, func(t *testing.T) {
+			prefs := store.At(t.TempDir())
+			if err := prefs.Save(settingsFile, settings{Theme: themeChoice(look.theme), Language: look.language, DisableAutoSave: true}); err != nil {
+				t.Fatal(err)
+			}
+			var screen *headless.Session
+			h := newHarnessWithDriver(t, Options{
+				Kernel: &testKernel{Client: core.NewClient()}, Store: prefs, Languages: []string{look.language},
+				AgentKernel: agents.NewClient(&agentCore{}),
+			}, func(config app.Config) (*app.Driver, func(), error) {
+				config.Width, config.Height = 1280, 800
+				var err error
+				screen, err = headless.Open(config, nil, headless.Options{})
+				if err != nil {
+					return nil, nil, err
+				}
+				return screen.Driver(), screen.Close, nil
+			})
+			p := h.openTree(t, t.TempDir())
+			h.settleChain()
+			tab := sampleAgentConversation()
+			tab.agent.DisplayName = "Sample Agent"
+			v := &h.app.agentsView
+			v.catalog, v.configured = []agents.CatalogAgent{tab.agent}, true
+			v.conversations = []*agentConversation{tab}
+			h.click(center(h.button(itemAgents)))
+			h.app.openAgentTab(p, tab)
+			h.redraw()
+			h.settleChain()
+			sidebar := i18n.SharedFormat(h.app.language(), "desktop.agents.allInEditorPill", map[string]string{"count": "1"})
+			editor, side := switcherAnchors(t, h, agentConversationTitle(tab), sidebar)
+			for _, which := range []string{"editor", "sidebar"} {
+				if which == "editor" {
+					h.click(editor)
+				} else {
+					h.click(side)
+				}
+				if err := h.driver.Move(20, 20); err != nil {
+					t.Fatal(err)
+				}
+				h.redraw()
+				h.settleChain()
+				if err := screen.Screenshot(filepath.Join(out, "switcher-"+which+"-"+look.theme+"-"+look.language+".png")); err != nil {
+					t.Fatal(err)
+				}
+				if boxes := visibleSwitcherSearches(h); len(boxes) != 1 {
+					t.Fatalf("%s switcher has %d search fields: %v", which, len(boxes), boxes)
+				}
+			}
+		})
+	}
+}

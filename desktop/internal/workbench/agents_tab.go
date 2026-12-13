@@ -109,6 +109,9 @@ func (a *App) closeAgentTab(p *project, conversation *agentConversation) {
 			a.focusSelected(p, group)
 		}
 	}
+	if v := &a.agentsView; v.menu == agentsMenuSwitch && v.menuFor == conversation {
+		v.menu, v.menuFor = agentsMenuNone, nil
+	}
 	conversation.tab = 0
 	conversation.historyOpen, conversation.historyPanel = false, nil
 }

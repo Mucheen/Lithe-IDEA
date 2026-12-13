@@ -285,7 +285,13 @@ func (a *App) agentSwitcher(p *project, conversation *agentConversation) {
 	} else {
 		title = i18n.SharedFormat(lang, "desktop.agents.allInEditorPill", map[string]string{"count": strconv.Itoa(len(v.conversations))})
 	}
-	open := v.menu == agentsMenuSwitch
+	// The sidebar can show a conversation or just the count of editor tabs.
+	// Only an editor header owns a specific tab; nil always names the sidebar.
+	var owner *agentConversation
+	if conversation != nil && conversation.tab != 0 {
+		owner = conversation
+	}
+	open := v.menu == agentsMenuSwitch && v.menuFor == owner
 	focused := components.ButtonRecipe(a.theme, components.ButtonGhost, gfx.State{FocusVisible: true})
 	t := a.agentTokens()
 	switcher := ui.ButtonBase(title).Height(28).Shrink(1).MinWidth(60).MaxWidth(agentSwitcherWidth).
@@ -314,14 +320,16 @@ func (a *App) agentSwitcher(p *project, conversation *agentConversation) {
 		ui.Icon(icons.AgentChevronDown).Size(11, 11).Color(t.textMuted).Shrink(0)
 	})
 	if switcher.Clicked() {
-		ui.After(func() { v.menu, v.switcherQuery = agentsMenuSwitch, "" })
+		ui.After(func() { v.menu, v.menuFor, v.switcherQuery = agentsMenuSwitch, owner, "" })
 	}
 	if !open {
 		return
 	}
 	stays := true
 	query := &v.switcherQuery
-	spec := ui.PopoverSpec{Align: ui.Start, AlignOffset: -4, Offset: 4, Width: 352, Padding: 1, ConsumeOutsidePress: true}
+	// An outside press can open the other switcher in one click. Viva
+	// consumes a press on the current anchor itself to toggle it closed.
+	spec := ui.PopoverSpec{Align: ui.Start, AlignOffset: -4, Offset: 4, Width: 352, Padding: 1}
 	ui.Part("menu")
 	closed := a.agentPopover(switcher, &stays, spec, func() {
 		t := a.agentTokens()
@@ -384,7 +392,7 @@ func (a *App) agentSwitcher(p *project, conversation *agentConversation) {
 					})
 					if row.Clicked() {
 						ui.After(func() {
-							a.agentsView.menu = agentsMenuNone
+							v.menu, v.menuFor = agentsMenuNone, nil
 							if each.tab != 0 {
 								a.openAgentTab(p, each)
 							} else {
@@ -407,9 +415,9 @@ func (a *App) agentSwitcher(p *project, conversation *agentConversation) {
 				})
 				if newButton.Clicked() {
 					ui.After(func() {
-						v.menu, v.newMenuInSidebarList = agentsMenuNew, false
-						if conversation != nil && conversation.tab != 0 {
-							v.menu, v.menuFor = agentsMenuTabNew, conversation
+						v.menu, v.menuFor, v.newMenuInSidebarList = agentsMenuNew, nil, false
+						if owner != nil {
+							v.menu, v.menuFor = agentsMenuTabNew, owner
 						}
 					})
 				}
@@ -423,8 +431,9 @@ func (a *App) agentSwitcher(p *project, conversation *agentConversation) {
 				})
 				if historyButton.Clicked() {
 					ui.After(func() {
-						if conversation != nil && conversation.tab != 0 {
-							conversation.historyOpen = true
+						v.menu, v.menuFor = agentsMenuNone, nil
+						if owner != nil {
+							owner.historyOpen = true
 							a.wantAgentHistory(p)
 							return
 						}
@@ -435,7 +444,7 @@ func (a *App) agentSwitcher(p *project, conversation *agentConversation) {
 		})
 	})
 	if closed {
-		v.menu = agentsMenuNone
+		v.menu, v.menuFor = agentsMenuNone, nil
 	}
 }
 
