@@ -1,0 +1,54 @@
+goos: darwin
+goarch: arm64
+pkg: github.com/1lck/Lithe-IDEA/desktop/internal/workbench
+cpu: Apple M5
+BenchmarkWorkbenchOpenProject/tree/1000files         	       6	  40504125 ns/op	13649886 B/op	    4878 allocs/op
+BenchmarkWorkbenchOpenProject/tree/1000files         	       6	  34373271 ns/op	13631028 B/op	    4302 allocs/op
+BenchmarkWorkbenchOpenProject/tree/1000files         	       7	  38071488 ns/op	13499996 B/op	    4000 allocs/op
+BenchmarkWorkbenchOpenProject/tree/1000files         	       5	  45070817 ns/op	13649462 B/op	    4410 allocs/op
+BenchmarkWorkbenchOpenProject/tree/1000files         	       7	  30904905 ns/op	13480426 B/op	    3940 allocs/op
+BenchmarkWorkbenchOpenProject/tree/1000files         	      12	  33859892 ns/op	13342298 B/op	    3513 allocs/op
+BenchmarkWorkbenchOpenProject/tree/20000files        	       6	  35867938 ns/op	13671605 B/op	    4644 allocs/op
+BenchmarkWorkbenchOpenProject/tree/20000files        	       9	  32767963 ns/op	13464888 B/op	    3893 allocs/op
+BenchmarkWorkbenchOpenProject/tree/20000files        	       6	  38128770 ns/op	13364681 B/op	    3448 allocs/op
+BenchmarkWorkbenchOpenProject/tree/20000files        	       6	  38583416 ns/op	13467037 B/op	    3699 allocs/op
+BenchmarkWorkbenchOpenProject/tree/20000files        	       6	  37280084 ns/op	13511516 B/op	    3810 allocs/op
+BenchmarkWorkbenchOpenProject/tree/20000files        	       6	  36713118 ns/op	13460334 B/op	    3694 allocs/op
+BenchmarkWorkbenchTreeScroll/wheel/1000rows          	     571	    399911 ns/op	   57003 B/op	     166 allocs/op
+BenchmarkWorkbenchTreeScroll/wheel/1000rows          	     537	    410477 ns/op	   57045 B/op	     166 allocs/op
+BenchmarkWorkbenchTreeScroll/wheel/1000rows          	     596	    386467 ns/op	   57275 B/op	     169 allocs/op
+BenchmarkWorkbenchTreeScroll/wheel/1000rows          	     697	    346182 ns/op	   56932 B/op	     167 allocs/op
+BenchmarkWorkbenchTreeScroll/wheel/1000rows          	     619	    363890 ns/op	   56677 B/op	     165 allocs/op
+BenchmarkWorkbenchTreeScroll/wheel/1000rows          	     646	    329386 ns/op	   57105 B/op	     168 allocs/op
+BenchmarkWorkbenchTreeScroll/wheel/20000rows         	     558	    399905 ns/op	   83117 B/op	     268 allocs/op
+BenchmarkWorkbenchTreeScroll/wheel/20000rows         	     588	    387168 ns/op	   81658 B/op	     262 allocs/op
+BenchmarkWorkbenchTreeScroll/wheel/20000rows         	     579	    377589 ns/op	   82077 B/op	     264 allocs/op
+BenchmarkWorkbenchTreeScroll/wheel/20000rows         	     512	    421846 ns/op	   85661 B/op	     278 allocs/op
+BenchmarkWorkbenchTreeScroll/wheel/20000rows         	     526	    417324 ns/op	   84836 B/op	     275 allocs/op
+BenchmarkWorkbenchTreeScroll/wheel/20000rows         	     570	    408126 ns/op	   82509 B/op	     266 allocs/op
+BenchmarkWorkbenchSearch/warm/1000files              	      24	  10175885 ns/op	  159614 B/op	     522 allocs/op
+BenchmarkWorkbenchSearch/warm/1000files              	      21	  10242194 ns/op	  159547 B/op	     516 allocs/op
+BenchmarkWorkbenchSearch/warm/1000files              	      24	  10575045 ns/op	  193491 B/op	     645 allocs/op
+BenchmarkWorkbenchSearch/warm/1000files              	      20	  10764317 ns/op	  164256 B/op	     530 allocs/op
+BenchmarkWorkbenchSearch/warm/1000files              	      19	  10794717 ns/op	  161924 B/op	     523 allocs/op
+BenchmarkWorkbenchSearch/warm/1000files              	      24	   9846493 ns/op	  159870 B/op	     519 allocs/op
+BenchmarkWorkbenchSearch/cold/1000files              	      13	  15756397 ns/op	  164804 B/op	     550 allocs/op
+BenchmarkWorkbenchSearch/cold/1000files              	      14	  16698574 ns/op	  161171 B/op	     540 allocs/op
+BenchmarkWorkbenchSearch/cold/1000files              	      13	  16227814 ns/op	  161248 B/op	     540 allocs/op
+BenchmarkWorkbenchSearch/cold/1000files              	      14	  15636744 ns/op	  161171 B/op	     540 allocs/op
+BenchmarkWorkbenchSearch/cold/1000files              	      14	  15811777 ns/op	  161171 B/op	     540 allocs/op
+BenchmarkWorkbenchSearch/cold/1000files              	      14	  15868414 ns/op	  161171 B/op	     540 allocs/op
+BenchmarkWorkbenchSearch/warm/20000files             	       4	  55819542 ns/op	  228280 B/op	     806 allocs/op
+BenchmarkWorkbenchSearch/warm/20000files             	       4	  53380042 ns/op	  228280 B/op	     806 allocs/op
+BenchmarkWorkbenchSearch/warm/20000files             	       4	  53364156 ns/op	  228280 B/op	     806 allocs/op
+BenchmarkWorkbenchSearch/warm/20000files             	       4	  56649792 ns/op	  228280 B/op	     806 allocs/op
+BenchmarkWorkbenchSearch/warm/20000files             	       4	  53410531 ns/op	  228280 B/op	     806 allocs/op
+BenchmarkWorkbenchSearch/warm/20000files             	       4	  53345760 ns/op	  228280 B/op	     806 allocs/op
+BenchmarkWorkbenchSearch/cold/20000files             	       2	 171987125 ns/op	  228688 B/op	     803 allocs/op
+BenchmarkWorkbenchSearch/cold/20000files             	       2	 175324084 ns/op	  231120 B/op	     805 allocs/op
+BenchmarkWorkbenchSearch/cold/20000files             	       1	 272451459 ns/op	  228688 B/op	     803 allocs/op
+BenchmarkWorkbenchSearch/cold/20000files             	       2	 173100771 ns/op	  231120 B/op	     805 allocs/op
+BenchmarkWorkbenchSearch/cold/20000files             	       2	 174404312 ns/op	  228688 B/op	     803 allocs/op
+BenchmarkWorkbenchSearch/cold/20000files             	       2	 173925646 ns/op	  228688 B/op	     803 allocs/op
+PASS
+ok  	github.com/1lck/Lithe-IDEA/desktop/internal/workbench	64.516s
