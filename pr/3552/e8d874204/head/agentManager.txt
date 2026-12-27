@@ -1,0 +1,36 @@
+goos: darwin
+goarch: arm64
+pkg: github.com/1lck/Lithe-IDEA/desktop/module/agent-manager/internal/aiwindow
+cpu: Apple M5
+BenchmarkAIWindowPagePaint/sessions-2         	     219	   1086974 ns/op	  523096 B/op	    6142 allocs/op
+BenchmarkAIWindowPagePaint/sessions-2         	     218	   1097282 ns/op	  523096 B/op	    6142 allocs/op
+BenchmarkAIWindowPagePaint/sessions-2         	     216	   1107472 ns/op	  523096 B/op	    6142 allocs/op
+BenchmarkAIWindowPagePaint/sessions-2         	     214	   1119582 ns/op	  523096 B/op	    6142 allocs/op
+BenchmarkAIWindowPagePaint/sessions-2         	     214	   1096004 ns/op	  523096 B/op	    6142 allocs/op
+BenchmarkAIWindowPagePaint/sessions-2         	     219	   1088924 ns/op	  523096 B/op	    6142 allocs/op
+BenchmarkAIWindowPagePaint/library-2          	     722	    318862 ns/op	    5112 B/op	      48 allocs/op
+BenchmarkAIWindowPagePaint/library-2          	     752	    319354 ns/op	    5112 B/op	      48 allocs/op
+BenchmarkAIWindowPagePaint/library-2          	     751	    318571 ns/op	    5112 B/op	      48 allocs/op
+BenchmarkAIWindowPagePaint/library-2          	     751	    319732 ns/op	    5112 B/op	      48 allocs/op
+BenchmarkAIWindowPagePaint/library-2          	     750	    319711 ns/op	    5112 B/op	      48 allocs/op
+BenchmarkAIWindowPagePaint/library-2          	     752	    319143 ns/op	    5112 B/op	      48 allocs/op
+BenchmarkAIWindowPagePaint/usage-2            	     368	    650038 ns/op	   21016 B/op	     393 allocs/op
+BenchmarkAIWindowPagePaint/usage-2            	     369	    654998 ns/op	   21016 B/op	     393 allocs/op
+BenchmarkAIWindowPagePaint/usage-2            	     372	    645586 ns/op	   21016 B/op	     393 allocs/op
+BenchmarkAIWindowPagePaint/usage-2            	     370	    648299 ns/op	   21016 B/op	     393 allocs/op
+BenchmarkAIWindowPagePaint/usage-2            	     364	    648661 ns/op	   21016 B/op	     393 allocs/op
+BenchmarkAIWindowPagePaint/usage-2            	     370	    646265 ns/op	   21016 B/op	     393 allocs/op
+BenchmarkAIWindowPagePaint/agents-2           	     747	    320977 ns/op	   27336 B/op	     121 allocs/op
+BenchmarkAIWindowPagePaint/agents-2           	     744	    322056 ns/op	   27336 B/op	     121 allocs/op
+BenchmarkAIWindowPagePaint/agents-2           	     748	    322052 ns/op	   27336 B/op	     121 allocs/op
+BenchmarkAIWindowPagePaint/agents-2           	     752	    321198 ns/op	   27336 B/op	     121 allocs/op
+BenchmarkAIWindowPagePaint/agents-2           	     753	    320303 ns/op	   27336 B/op	     121 allocs/op
+BenchmarkAIWindowPagePaint/agents-2           	     746	    321875 ns/op	   27336 B/op	     121 allocs/op
+BenchmarkAIWindowPagePaint/providers-2        	     910	    262863 ns/op	    6500 B/op	      78 allocs/op
+BenchmarkAIWindowPagePaint/providers-2        	     919	    263223 ns/op	    6500 B/op	      78 allocs/op
+BenchmarkAIWindowPagePaint/providers-2        	     918	    263502 ns/op	    6500 B/op	      78 allocs/op
+BenchmarkAIWindowPagePaint/providers-2        	     913	    263475 ns/op	    6500 B/op	      78 allocs/op
+BenchmarkAIWindowPagePaint/providers-2        	     906	    264998 ns/op	    6500 B/op	      78 allocs/op
+BenchmarkAIWindowPagePaint/providers-2        	     909	    264407 ns/op	    6499 B/op	      78 allocs/op
+PASS
+ok  	github.com/1lck/Lithe-IDEA/desktop/module/agent-manager/internal/aiwindow	8.604s

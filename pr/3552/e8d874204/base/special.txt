@@ -1,0 +1,176 @@
+goos: darwin
+goarch: arm64
+pkg: github.com/1lck/Lithe-IDEA/desktop/internal/workbench
+cpu: Apple M5
+BenchmarkOpenProjectWithSyntheticBuildBackend-2   	       1	 229981625 ns/op	14071928 B/op	   12168 allocs/op
+BenchmarkOpenProjectWithSyntheticBuildBackend-2   	      13	  18490298 ns/op	 5438166 B/op	    3651 allocs/op
+BenchmarkOpenProjectWithSyntheticBuildBackend-2   	      10	  20777050 ns/op	 5631649 B/op	    3551 allocs/op
+BenchmarkOpenProjectWithSyntheticBuildBackend-2   	      10	  20183800 ns/op	 5724793 B/op	    4071 allocs/op
+BenchmarkOpenProjectWithSyntheticBuildBackend-2   	      10	  21914150 ns/op	 5689209 B/op	    3886 allocs/op
+BenchmarkOpenProjectWithSyntheticBuildBackend-2   	      10	  21308908 ns/op	 5722120 B/op	    4222 allocs/op
+BenchmarkProjectTreeFirstExpand500-2              	      27	  10116921 ns/op	17321324 B/op	    3868 allocs/op
+BenchmarkProjectTreeFirstExpand500-2              	      28	   9557205 ns/op	16079751 B/op	    3921 allocs/op
+BenchmarkProjectTreeFirstExpand500-2              	      22	   9814044 ns/op	16021646 B/op	    3894 allocs/op
+BenchmarkProjectTreeFirstExpand500-2              	      26	  10133652 ns/op	16915862 B/op	    3894 allocs/op
+BenchmarkProjectTreeFirstExpand500-2              	      22	   9973246 ns/op	16279174 B/op	    3958 allocs/op
+BenchmarkProjectTreeFirstExpand500-2              	      25	  10041405 ns/op	16377525 B/op	    3930 allocs/op
+BenchmarkProjectTreeResize1000-2                  	     366	    632426 ns/op	   10348 B/op	      86 allocs/op
+BenchmarkProjectTreeResize1000-2                  	     369	    637142 ns/op	    9579 B/op	      82 allocs/op
+BenchmarkProjectTreeResize1000-2                  	     372	    629660 ns/op	   10265 B/op	      85 allocs/op
+BenchmarkProjectTreeResize1000-2                  	     367	    633449 ns/op	   10016 B/op	      86 allocs/op
+BenchmarkProjectTreeResize1000-2                  	     368	    643812 ns/op	   10372 B/op	      86 allocs/op
+BenchmarkProjectTreeResize1000-2                  	     366	    629326 ns/op	   10723 B/op	      86 allocs/op
+BenchmarkGitPanels/CommitPaint/1000changes-2      	     496	    473127 ns/op	    7084 B/op	     131 allocs/op
+BenchmarkGitPanels/CommitPaint/1000changes-2      	     507	    471638 ns/op	    7056 B/op	     131 allocs/op
+BenchmarkGitPanels/CommitPaint/1000changes-2      	     510	    470171 ns/op	    7056 B/op	     131 allocs/op
+BenchmarkGitPanels/CommitPaint/1000changes-2      	     505	    472453 ns/op	    7056 B/op	     131 allocs/op
+BenchmarkGitPanels/CommitPaint/1000changes-2      	     508	    470729 ns/op	    7056 B/op	     131 allocs/op
+BenchmarkGitPanels/CommitPaint/1000changes-2      	     506	    471813 ns/op	    7056 B/op	     131 allocs/op
+BenchmarkGitPanels/CommitScroll/1000changes-2     	     426	    563017 ns/op	   11264 B/op	     139 allocs/op
+BenchmarkGitPanels/CommitScroll/1000changes-2     	     429	    560452 ns/op	   11162 B/op	     138 allocs/op
+BenchmarkGitPanels/CommitScroll/1000changes-2     	     427	    559508 ns/op	   11162 B/op	     138 allocs/op
+BenchmarkGitPanels/CommitScroll/1000changes-2     	     426	    567952 ns/op	   11172 B/op	     139 allocs/op
+BenchmarkGitPanels/CommitScroll/1000changes-2     	     422	    563422 ns/op	   11172 B/op	     139 allocs/op
+BenchmarkGitPanels/CommitScroll/1000changes-2     	     429	    558307 ns/op	   11162 B/op	     138 allocs/op
+BenchmarkGitPanels/DiffPaint/5000lines-2          	     315	    754958 ns/op	    7616 B/op	     155 allocs/op
+BenchmarkGitPanels/DiffPaint/5000lines-2          	     292	    776580 ns/op	    7616 B/op	     155 allocs/op
+BenchmarkGitPanels/DiffPaint/5000lines-2          	     316	    767246 ns/op	    7616 B/op	     155 allocs/op
+BenchmarkGitPanels/DiffPaint/5000lines-2          	     309	    762785 ns/op	    7616 B/op	     155 allocs/op
+BenchmarkGitPanels/DiffPaint/5000lines-2          	     316	    752825 ns/op	    7616 B/op	     155 allocs/op
+BenchmarkGitPanels/DiffPaint/5000lines-2          	     316	    750816 ns/op	    7616 B/op	     155 allocs/op
+BenchmarkGitPanels/DiffScroll/5000lines-2         	     291	    821331 ns/op	    8113 B/op	     157 allocs/op
+BenchmarkGitPanels/DiffScroll/5000lines-2         	     290	    821396 ns/op	    8112 B/op	     157 allocs/op
+BenchmarkGitPanels/DiffScroll/5000lines-2         	     290	    820972 ns/op	    8112 B/op	     157 allocs/op
+BenchmarkGitPanels/DiffScroll/5000lines-2         	     290	    821494 ns/op	    8112 B/op	     157 allocs/op
+BenchmarkGitPanels/DiffScroll/5000lines-2         	     290	    822941 ns/op	    8112 B/op	     157 allocs/op
+BenchmarkGitPanels/DiffScroll/5000lines-2         	     291	    819449 ns/op	    8113 B/op	     157 allocs/op
+BenchmarkVcsChangeLists/Paint/1000changes-2       	     504	    471882 ns/op	    4442 B/op	      79 allocs/op
+BenchmarkVcsChangeLists/Paint/1000changes-2       	     505	    468509 ns/op	    4432 B/op	      79 allocs/op
+BenchmarkVcsChangeLists/Paint/1000changes-2       	     512	    466290 ns/op	    4432 B/op	      79 allocs/op
+BenchmarkVcsChangeLists/Paint/1000changes-2       	     513	    467592 ns/op	    4432 B/op	      79 allocs/op
+BenchmarkVcsChangeLists/Paint/1000changes-2       	     510	    467883 ns/op	    4432 B/op	      79 allocs/op
+BenchmarkVcsChangeLists/Paint/1000changes-2       	     496	    475808 ns/op	    4432 B/op	      79 allocs/op
+BenchmarkVcsChangeLists/Scroll/1000changes-2      	     432	    554987 ns/op	   11720 B/op	      91 allocs/op
+BenchmarkVcsChangeLists/Scroll/1000changes-2      	     429	    554104 ns/op	   11683 B/op	      91 allocs/op
+BenchmarkVcsChangeLists/Scroll/1000changes-2      	     430	    553201 ns/op	   11692 B/op	      91 allocs/op
+BenchmarkVcsChangeLists/Scroll/1000changes-2      	     429	    553706 ns/op	   11683 B/op	      91 allocs/op
+BenchmarkVcsChangeLists/Scroll/1000changes-2      	     430	    553829 ns/op	   11692 B/op	      91 allocs/op
+BenchmarkVcsChangeLists/Scroll/1000changes-2      	     433	    553610 ns/op	   11683 B/op	      91 allocs/op
+BenchmarkGitLogAppend100/Projection/1000-2        	      24	   9184182 ns/op	 2457145 B/op	   12060 allocs/op
+BenchmarkGitLogAppend100/Projection/1000-2        	      25	   9344155 ns/op	 2482340 B/op	   12062 allocs/op
+BenchmarkGitLogAppend100/Projection/1000-2        	      25	   9369780 ns/op	 2455040 B/op	   12061 allocs/op
+BenchmarkGitLogAppend100/Projection/1000-2        	      25	   9312378 ns/op	 2482563 B/op	   12062 allocs/op
+BenchmarkGitLogAppend100/Projection/1000-2        	      25	   9291268 ns/op	 2455124 B/op	   12061 allocs/op
+BenchmarkGitLogAppend100/Projection/1000-2        	      25	   9358723 ns/op	 2427338 B/op	   12059 allocs/op
+BenchmarkGitLogAppend100/Page/1000-2              	      24	   9615913 ns/op	      5123 publish-ns/op	 2847778 B/op	   12255 allocs/op
+BenchmarkGitLogAppend100/Page/1000-2              	      24	   9700338 ns/op	      5154 publish-ns/op	 2847922 B/op	   12253 allocs/op
+BenchmarkGitLogAppend100/Page/1000-2              	      24	   9609984 ns/op	      4755 publish-ns/op	 2859010 B/op	   12252 allocs/op
+BenchmarkGitLogAppend100/Page/1000-2              	      24	  10938483 ns/op	     10238 publish-ns/op	 2867634 B/op	   12253 allocs/op
+BenchmarkGitLogAppend100/Page/1000-2              	      24	   9592696 ns/op	      5330 publish-ns/op	 2868084 B/op	   12254 allocs/op
+BenchmarkGitLogAppend100/Page/1000-2              	      24	   9619582 ns/op	      5385 publish-ns/op	 2838854 B/op	   12252 allocs/op
+BenchmarkGitLogAppend100/Projection/5000-2        	       5	  46587508 ns/op	12989857 B/op	   55719 allocs/op
+BenchmarkGitLogAppend100/Projection/5000-2        	       5	  44584425 ns/op	13125284 B/op	   55722 allocs/op
+BenchmarkGitLogAppend100/Projection/5000-2        	       5	  44248883 ns/op	13126427 B/op	   55725 allocs/op
+BenchmarkGitLogAppend100/Projection/5000-2        	       5	  44512450 ns/op	12475531 B/op	   55713 allocs/op
+BenchmarkGitLogAppend100/Projection/5000-2        	       5	  44242733 ns/op	12477633 B/op	   55716 allocs/op
+BenchmarkGitLogAppend100/Projection/5000-2        	       5	  44045833 ns/op	12477672 B/op	   55717 allocs/op
+BenchmarkGitLogAppend100/Page/5000-2              	       5	  45387408 ns/op	      9358 publish-ns/op	14345025 B/op	   55811 allocs/op
+BenchmarkGitLogAppend100/Page/5000-2              	       5	  44877417 ns/op	      8450 publish-ns/op	13695281 B/op	   55802 allocs/op
+BenchmarkGitLogAppend100/Page/5000-2              	       5	  44902125 ns/op	     10083 publish-ns/op	13696388 B/op	   55804 allocs/op
+BenchmarkGitLogAppend100/Page/5000-2              	       5	  44701242 ns/op	      9575 publish-ns/op	14346136 B/op	   55814 allocs/op
+BenchmarkGitLogAppend100/Page/5000-2              	       5	  45298342 ns/op	      8234 publish-ns/op	14345035 B/op	   55812 allocs/op
+BenchmarkGitLogAppend100/Page/5000-2              	       5	  45695067 ns/op	     10000 publish-ns/op	14992744 B/op	   55818 allocs/op
+BenchmarkGitLogAppend100/Projection/10000-2       	       2	 101653334 ns/op	29655052 B/op	  110347 allocs/op
+BenchmarkGitLogAppend100/Projection/10000-2       	       3	  88565583 ns/op	29058730 B/op	  110345 allocs/op
+BenchmarkGitLogAppend100/Projection/10000-2       	       3	  87693070 ns/op	29058730 B/op	  110345 allocs/op
+BenchmarkGitLogAppend100/Projection/10000-2       	       3	  90801806 ns/op	26844384 B/op	  110331 allocs/op
+BenchmarkGitLogAppend100/Projection/10000-2       	       3	  89877430 ns/op	29058730 B/op	  110345 allocs/op
+BenchmarkGitLogAppend100/Projection/10000-2       	       3	  89309361 ns/op	29060517 B/op	  110348 allocs/op
+BenchmarkGitLogAppend100/Page/10000-2             	       3	  91169889 ns/op	     12709 publish-ns/op	33695616 B/op	  110490 allocs/op
+BenchmarkGitLogAppend100/Page/10000-2             	       3	  89671486 ns/op	     10167 publish-ns/op	33695658 B/op	  110491 allocs/op
+BenchmarkGitLogAppend100/Page/10000-2             	       3	  89806778 ns/op	     11444 publish-ns/op	31479520 B/op	  110474 allocs/op
+BenchmarkGitLogAppend100/Page/10000-2             	       3	  89701028 ns/op	     10583 publish-ns/op	29265125 B/op	  110459 allocs/op
+BenchmarkGitLogAppend100/Page/10000-2             	       3	  92234945 ns/op	      9153 publish-ns/op	33690234 B/op	  110481 allocs/op
+BenchmarkGitLogAppend100/Page/10000-2             	       3	  92645903 ns/op	     10389 publish-ns/op	31477733 B/op	  110471 allocs/op
+BenchmarkGitLogSteady/Rows10k/query=-2            	 5632788	        42.47 ns/op	       0 B/op	       0 allocs/op
+BenchmarkGitLogSteady/Rows10k/query=-2            	 5699284	        42.12 ns/op	       0 B/op	       0 allocs/op
+BenchmarkGitLogSteady/Rows10k/query=-2            	 5683605	        42.29 ns/op	       0 B/op	       0 allocs/op
+BenchmarkGitLogSteady/Rows10k/query=-2            	 5721442	        42.05 ns/op	       0 B/op	       0 allocs/op
+BenchmarkGitLogSteady/Rows10k/query=-2            	 5703054	        41.73 ns/op	       0 B/op	       0 allocs/op
+BenchmarkGitLogSteady/Rows10k/query=-2            	 5729763	        41.93 ns/op	       0 B/op	       0 allocs/op
+BenchmarkGitLogSteady/Rows10k/query=topic09-2     	 5536395	        42.91 ns/op	       0 B/op	       0 allocs/op
+BenchmarkGitLogSteady/Rows10k/query=topic09-2     	 5644324	        42.82 ns/op	       0 B/op	       0 allocs/op
+BenchmarkGitLogSteady/Rows10k/query=topic09-2     	 5642406	        42.56 ns/op	       0 B/op	       0 allocs/op
+BenchmarkGitLogSteady/Rows10k/query=topic09-2     	 5654292	        42.08 ns/op	       0 B/op	       0 allocs/op
+BenchmarkGitLogSteady/Rows10k/query=topic09-2     	 5605478	        42.54 ns/op	       0 B/op	       0 allocs/op
+BenchmarkGitLogSteady/Rows10k/query=topic09-2     	 5709918	        42.23 ns/op	       0 B/op	       0 allocs/op
+BenchmarkGitLogSteady/Selection10k-2              	  627190	       382.2 ns/op	     272 B/op	       2 allocs/op
+BenchmarkGitLogSteady/Selection10k-2              	  637958	       391.1 ns/op	     272 B/op	       2 allocs/op
+BenchmarkGitLogSteady/Selection10k-2              	  662479	       380.9 ns/op	     272 B/op	       2 allocs/op
+BenchmarkGitLogSteady/Selection10k-2              	  650862	       389.1 ns/op	     272 B/op	       2 allocs/op
+BenchmarkGitLogSteady/Selection10k-2              	  671500	       383.5 ns/op	     272 B/op	       2 allocs/op
+BenchmarkGitLogSteady/Selection10k-2              	  670148	       383.4 ns/op	     272 B/op	       2 allocs/op
+BenchmarkGitLogSteady/Paint10kRefs50kCommits-2    	     399	    586385 ns/op	    6155 B/op	      86 allocs/op
+BenchmarkGitLogSteady/Paint10kRefs50kCommits-2    	     409	    582992 ns/op	    6150 B/op	      86 allocs/op
+BenchmarkGitLogSteady/Paint10kRefs50kCommits-2    	     406	    588844 ns/op	    5101 B/op	      80 allocs/op
+BenchmarkGitLogSteady/Paint10kRefs50kCommits-2    	     398	    589218 ns/op	    6183 B/op	      86 allocs/op
+BenchmarkGitLogSteady/Paint10kRefs50kCommits-2    	     396	    589632 ns/op	    6160 B/op	      86 allocs/op
+BenchmarkGitLogSteady/Paint10kRefs50kCommits-2    	     403	    589166 ns/op	    5101 B/op	      80 allocs/op
+BenchmarkLargeDocumentWindow/wheel/10MiB-2        	     310	    901626 ns/op	   1111250 p99-ns	   1383250 worst-ns	    7764 B/op	     104 allocs/op
+BenchmarkLargeDocumentWindow/wheel/10MiB-2        	     433	    667650 ns/op	   1050667 p99-ns	   1130541 worst-ns	    3825 B/op	      73 allocs/op
+BenchmarkLargeDocumentWindow/wheel/10MiB-2        	     434	    550072 ns/op	    579167 p99-ns	    590000 worst-ns	    3051 B/op	      58 allocs/op
+BenchmarkLargeDocumentWindow/wheel/10MiB-2        	     435	    550496 ns/op	    586333 p99-ns	    602041 worst-ns	    3053 B/op	      58 allocs/op
+BenchmarkLargeDocumentWindow/wheel/10MiB-2        	     434	    551413 ns/op	    578250 p99-ns	    601625 worst-ns	    3051 B/op	      58 allocs/op
+BenchmarkLargeDocumentWindow/wheel/10MiB-2        	     430	    552130 ns/op	    584958 p99-ns	    964083 worst-ns	    3048 B/op	      57 allocs/op
+BenchmarkLargeDocumentWindow/fling/10MiB-2        	     139	   1722028 ns/op	   1885458 p99-ns	   1970791 worst-ns	   22986 B/op	     171 allocs/op
+BenchmarkLargeDocumentWindow/fling/10MiB-2        	     136	   1732957 ns/op	   1907208 p99-ns	   1910417 worst-ns	   11364 B/op	     171 allocs/op
+BenchmarkLargeDocumentWindow/fling/10MiB-2        	     139	   1714317 ns/op	   1856292 p99-ns	   1883625 worst-ns	   11341 B/op	     171 allocs/op
+BenchmarkLargeDocumentWindow/fling/10MiB-2        	     138	   1723657 ns/op	   1981208 p99-ns	   2471167 worst-ns	   11349 B/op	     171 allocs/op
+BenchmarkLargeDocumentWindow/fling/10MiB-2        	     139	   1709315 ns/op	   1783417 p99-ns	   1807625 worst-ns	   11341 B/op	     171 allocs/op
+BenchmarkLargeDocumentWindow/fling/10MiB-2        	     139	   1719623 ns/op	   2200042 p99-ns	   2457042 worst-ns	   11341 B/op	     171 allocs/op
+BenchmarkMarkdownEditing/selection/5actions-2     	     186	   1262749 ns/op	   67596 B/op	     259 allocs/op
+BenchmarkMarkdownEditing/selection/5actions-2     	     192	   1237623 ns/op	   65297 B/op	     245 allocs/op
+BenchmarkMarkdownEditing/selection/5actions-2     	     192	   1245327 ns/op	   65297 B/op	     245 allocs/op
+BenchmarkMarkdownEditing/selection/5actions-2     	     181	   1277499 ns/op	   67722 B/op	     260 allocs/op
+BenchmarkMarkdownEditing/selection/5actions-2     	     192	   1240247 ns/op	   67499 B/op	     258 allocs/op
+BenchmarkMarkdownEditing/selection/5actions-2     	     193	   1236495 ns/op	   67471 B/op	     258 allocs/op
+BenchmarkMarkdownEditing/slashInput/6headings-2   	     196	   1215682 ns/op	   19835 B/op	     277 allocs/op
+BenchmarkMarkdownEditing/slashInput/6headings-2   	     198	   1217793 ns/op	   19799 B/op	     276 allocs/op
+BenchmarkMarkdownEditing/slashInput/6headings-2   	     198	   1211666 ns/op	   19815 B/op	     276 allocs/op
+BenchmarkMarkdownEditing/slashInput/6headings-2   	     196	   1213055 ns/op	   19799 B/op	     276 allocs/op
+BenchmarkMarkdownEditing/slashInput/6headings-2   	     198	   1209863 ns/op	   19815 B/op	     276 allocs/op
+BenchmarkMarkdownEditing/slashInput/6headings-2   	     195	   1218108 ns/op	   19808 B/op	     276 allocs/op
+BenchmarkMarkdownEditing/slashPaint/13items-2     	     524	    441463 ns/op	    2951 B/op	      73 allocs/op
+BenchmarkMarkdownEditing/slashPaint/13items-2     	     541	    441246 ns/op	    2941 B/op	      73 allocs/op
+BenchmarkMarkdownEditing/slashPaint/13items-2     	     541	    439116 ns/op	    2942 B/op	      73 allocs/op
+BenchmarkMarkdownEditing/slashPaint/13items-2     	     536	    438526 ns/op	    2942 B/op	      73 allocs/op
+BenchmarkMarkdownEditing/slashPaint/13items-2     	     532	    437423 ns/op	    2942 B/op	      73 allocs/op
+BenchmarkMarkdownEditing/slashPaint/13items-2     	     523	    440836 ns/op	    2943 B/op	      73 allocs/op
+BenchmarkPluginProcessView/Paint/1000rows-2       	     760	    311994 ns/op	    2115 B/op	      43 allocs/op
+BenchmarkPluginProcessView/Paint/1000rows-2       	     764	    311668 ns/op	    2112 B/op	      43 allocs/op
+BenchmarkPluginProcessView/Paint/1000rows-2       	     764	    310850 ns/op	    2112 B/op	      43 allocs/op
+BenchmarkPluginProcessView/Paint/1000rows-2       	     774	    311334 ns/op	    2112 B/op	      43 allocs/op
+BenchmarkPluginProcessView/Paint/1000rows-2       	     768	    310832 ns/op	    2112 B/op	      43 allocs/op
+BenchmarkPluginProcessView/Paint/1000rows-2       	     760	    312381 ns/op	    2112 B/op	      43 allocs/op
+BenchmarkChromeEditorScroll/default-2             	     228	    925641 ns/op	   24170 B/op	     113 allocs/op
+BenchmarkChromeEditorScroll/default-2             	     259	    841612 ns/op	   14097 B/op	      98 allocs/op
+BenchmarkChromeEditorScroll/default-2             	     230	    916184 ns/op	    9651 B/op	     110 allocs/op
+BenchmarkChromeEditorScroll/default-2             	     260	    836813 ns/op	    8159 B/op	      98 allocs/op
+BenchmarkChromeEditorScroll/default-2             	     228	    944902 ns/op	   18245 B/op	     113 allocs/op
+BenchmarkChromeEditorScroll/default-2             	     272	    820766 ns/op	    8011 B/op	      94 allocs/op
+BenchmarkChromeEditorScroll/rebound-2             	     256	    847918 ns/op	   15309 B/op	     100 allocs/op
+BenchmarkChromeEditorScroll/rebound-2             	     264	    833748 ns/op	    8118 B/op	      97 allocs/op
+BenchmarkChromeEditorScroll/rebound-2             	     256	    851027 ns/op	   21743 B/op	     101 allocs/op
+BenchmarkChromeEditorScroll/rebound-2             	     258	    843370 ns/op	   21609 B/op	     101 allocs/op
+BenchmarkChromeEditorScroll/rebound-2             	     177	   1407726 ns/op	   36865 B/op	     136 allocs/op
+BenchmarkChromeEditorScroll/rebound-2             	     216	    981535 ns/op	   30514 B/op	     118 allocs/op
+BenchmarkChromeTooltips-2                         	 3707388	        64.79 ns/op	       0 B/op	       0 allocs/op
+BenchmarkChromeTooltips-2                         	 3661587	        65.96 ns/op	       0 B/op	       0 allocs/op
+BenchmarkChromeTooltips-2                         	 3654448	        66.10 ns/op	       0 B/op	       0 allocs/op
+BenchmarkChromeTooltips-2                         	 3647170	        66.28 ns/op	       0 B/op	       0 allocs/op
+BenchmarkChromeTooltips-2                         	 3641692	        65.52 ns/op	       0 B/op	       0 allocs/op
+BenchmarkChromeTooltips-2                         	 3625780	        67.09 ns/op	       0 B/op	       0 allocs/op
+PASS
+ok  	github.com/1lck/Lithe-IDEA/desktop/internal/workbench	62.341s
+PASS
+ok  	github.com/1lck/Lithe-IDEA/desktop/module/agent-manager/internal/agentchat	1.024s
