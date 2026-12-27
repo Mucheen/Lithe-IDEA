@@ -1,0 +1,31 @@
+{
+  "sha": "0ce32d810cfb4fc6c4966539fc8aa50c4c64b20e",
+  "core": "420af5119ffd6c3cd192693e772128746b7cf7ee",
+  "repository": "https://github.com/Lithe-IDEA/Lithe-core-rust.git",
+  "go": "go version go1.27.5 darwin/arm64",
+  "rust": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
+  "viva": "github.com/Lithe-IDEA/viva@v0.7.2-0.20261226091543-5c199150ab9d",
+  "terminalViva": "github.com/Lithe-IDEA/viva@v0.7.2-0.20261226091543-5c199150ab9d",
+  "limn": "github.com/ekesti/limn@v0.9.0",
+  "profile": "release",
+  "editor": "ea935dfb28525b97bbf14590372c9e8392b69f214d8831432adfaf766b97128f",
+  "workbench": "262e0174abe7d0326679875a167e36c8f460ba37c098ba183a605d376c4515a4",
+  "machine": "Apple M5 (darwin/arm64, GOMAXPROCS=2)",
+  "goFlags": "-p=1 -ldflags=-w -gcflags=all=-dwarf=false",
+  "files": {
+    "editor.txt": "f92d1c962c2eb67bf14979325f596c050c36fbe076e339fec921c4855b5007ff",
+    "workbench.txt": "f8e6d8050fc126f672b5ff78438fa8f4757ebaad8da6056d64b925e3c06d54af",
+    "special.txt": "93882beff16432797476d34cb7c644c49d1dbfa591a5086445732f3dcadbbad9",
+    "encoding.txt": "a0363418d5a8061500695165ca27f596712661b7b3135dba89a2a386adbd2d72",
+    "modules.txt": "d1e0366b3c371332b2e59becb3416aaab3e94ce580e631164df92424d2aa9a3e",
+    "agentManager.txt": "06f3c5adea6ea18163a1a0df561b6647c13bc6ddbe6d07d4236ae7afa6ff3f88",
+    "terminal.txt": "d57cb2318332dbbfb1f067e824ed688b73133a21d879b97625c6797b416de153",
+    "checks.jsonl": "6b74caf7010813d6be475f4d14e5f6d24fb57f8cef76e9382bbd8545a697ca71",
+    "history-1.txt": "8f1ea90a1070f0a48e27b1d6116b526349a963d222f7fb49ea404b0925efe36b",
+    "history-2.txt": "4c6823bbd676f0644da6acfe6ec9e8b143749f690bf63fb12a1e0d014f7140d9",
+    "history-3.txt": "b40f4c14b0ede9e499693cbdfc730af11277d779eacbcd77b55e42fe8c0099d4",
+    "history-4.txt": "4eabeed46db007b28de9c1bbd3583ee5e0adbd6f65e80de80af568d17b64aaca",
+    "history-5.txt": "eeefc9245ea7e35e9821d3943f8ada6156407aef8d128bdd6a47daba44513f82",
+    "history-6.txt": "2d55e2394f2c465f9ecd4d51c65c81315458780e4d35da23b5b4082f715b96fc"
+  }
+}
