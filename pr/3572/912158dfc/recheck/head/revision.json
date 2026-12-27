@@ -1,0 +1,15 @@
+{
+  "sha": "912158dfc217e1dd70ef3748fdb880dd29148122",
+  "core": "a1e84700f1e8e27d97533018c53cff3c7b73871c",
+  "repository": "https://github.com/Lithe-IDEA/Lithe-core-rust.git",
+  "go": "go version go1.27.5 darwin/arm64",
+  "rust": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
+  "viva": "github.com/Lithe-IDEA/viva@v0.7.2-0.20261226091543-5c199150ab9d",
+  "terminalViva": "github.com/Lithe-IDEA/viva@v0.7.2-0.20261226091543-5c199150ab9d",
+  "limn": "github.com/ekesti/limn@v0.9.0",
+  "profile": "release",
+  "editor": "ea935dfb28525b97bbf14590372c9e8392b69f214d8831432adfaf766b97128f",
+  "workbench": "262e0174abe7d0326679875a167e36c8f460ba37c098ba183a605d376c4515a4",
+  "machine": "Apple M5 (darwin/arm64, GOMAXPROCS=2)",
+  "goFlags": "-p=1 -ldflags=-w -gcflags=all=-dwarf=false"
+}

@@ -1,0 +1,12 @@
+goos: darwin
+goarch: arm64
+pkg: lithe.local/mottyterminal/internal/term
+cpu: Apple M5
+BenchmarkWriteCJKText-2   	     296	    788769 ns/op	       249.6 cpu-MB/s	    789159 cpu-ns/op	    4475 B/op	      33 allocs/op
+BenchmarkWriteCJKText-2   	     340	    734347 ns/op	       274.7 cpu-MB/s	    717076 cpu-ns/op	    3896 B/op	      29 allocs/op
+BenchmarkWriteCJKText-2   	     349	    687564 ns/op	       286.5 cpu-MB/s	    687576 cpu-ns/op	    3795 B/op	      28 allocs/op
+BenchmarkWriteCJKText-2   	     345	    693777 ns/op	       283.9 cpu-MB/s	    693832 cpu-ns/op	    3839 B/op	      29 allocs/op
+BenchmarkWriteCJKText-2   	     346	    691729 ns/op	       284.7 cpu-MB/s	    691884 cpu-ns/op	    3828 B/op	      28 allocs/op
+BenchmarkWriteCJKText-2   	     346	    691016 ns/op	       285.0 cpu-MB/s	    691153 cpu-ns/op	    3828 B/op	      28 allocs/op
+PASS
+ok  	lithe.local/mottyterminal/internal/term	1.867s

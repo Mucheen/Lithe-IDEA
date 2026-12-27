@@ -1,0 +1,2658 @@
+[
+  {
+    "name": "BenchmarkEditorRopeLineStart/go/100KiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      254.9,
+      249
+    ],
+    "allocs": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "BenchmarkEditorRopeLineStart/go/10MiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      320.29999999999995,
+      317.9
+    ],
+    "allocs": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "BenchmarkEditorRopeBytes/go/100KiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      3719.5,
+      3794
+    ],
+    "allocs": [
+      1,
+      1
+    ]
+  },
+  {
+    "name": "BenchmarkEditorRopeBytes/go/10MiB",
+    "selected": true,
+    "start": "明显变慢；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      324248,
+      321971.5
+    ],
+    "allocs": [
+      1,
+      1
+    ]
+  },
+  {
+    "name": "BenchmarkEditorSyntaxTypeInLine/go/100KiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      2275.5,
+      2277.5
+    ],
+    "allocs": [
+      6,
+      6
+    ]
+  },
+  {
+    "name": "BenchmarkEditorSyntaxTypeInLine/go/10MiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      2270.5,
+      2267.5
+    ],
+    "allocs": [
+      10,
+      10
+    ]
+  },
+  {
+    "name": "BenchmarkEditorSyntaxTypeInLine/java/100KiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      2008.5,
+      2009.5
+    ],
+    "allocs": [
+      6,
+      6
+    ]
+  },
+  {
+    "name": "BenchmarkEditorSyntaxTypeInLine/java/10MiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      2109.5,
+      2138
+    ],
+    "allocs": [
+      10,
+      10
+    ]
+  },
+  {
+    "name": "BenchmarkEditorSyntaxTypeInLine/markdown/100KiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      2034,
+      2036.5
+    ],
+    "allocs": [
+      6,
+      6
+    ]
+  },
+  {
+    "name": "BenchmarkEditorSyntaxTypeInLine/markdown/10MiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      2110,
+      2123
+    ],
+    "allocs": [
+      10,
+      10
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewFrameJitter/idle",
+    "selected": true,
+    "start": "worst-ns 增长；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      9964,
+      9923
+    ],
+    "allocs": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewFrameJitter/busy",
+    "selected": true,
+    "start": "worst-ns 增长；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      10081,
+      10073.5
+    ],
+    "allocs": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewPacedFrames/open-wrap/100KiB",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      242845063,
+      243044229.5
+    ],
+    "allocs": [
+      3042,
+      3038
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewPacedFrames/open-wrap/10MiB",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      242657937,
+      243567250.5
+    ],
+    "allocs": [
+      3719,
+      3718.5
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewPacedFrames/scroll/100KiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      993083041.5,
+      993212833
+    ],
+    "allocs": [
+      10017,
+      10018.5
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewPacedFrames/scroll/10MiB",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      992783478.5,
+      993548375
+    ],
+    "allocs": [
+      1215,
+      1215.5
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/go/100KiB",
+    "selected": false,
+    "start": "内存未见明显增长",
+    "later": "内存未见明显增长",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      1470605,
+      1477227
+    ],
+    "allocs": [
+      623,
+      623
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/go/10MiB",
+    "selected": false,
+    "start": "内存未见明显增长",
+    "later": "内存未见明显增长",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      6473073.5,
+      6499112
+    ],
+    "allocs": [
+      6460,
+      6460
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/json/100KiB",
+    "selected": false,
+    "start": "内存未见明显增长",
+    "later": "内存未见明显增长",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      1457191,
+      1456847.5
+    ],
+    "allocs": [
+      623,
+      623
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/json/10MiB",
+    "selected": false,
+    "start": "内存未见明显增长",
+    "later": "内存未见明显增长",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      13543519.5,
+      13546109.5
+    ],
+    "allocs": [
+      6389,
+      6389
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/markdown/100KiB",
+    "selected": false,
+    "start": "内存未见明显增长",
+    "later": "内存未见明显增长",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      1430914,
+      1443039.5
+    ],
+    "allocs": [
+      630,
+      630
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/markdown/10MiB",
+    "selected": false,
+    "start": "内存未见明显增长",
+    "later": "内存未见明显增长",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      4862242,
+      4862073
+    ],
+    "allocs": [
+      6552,
+      6552
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/mixed/100KiB",
+    "selected": false,
+    "start": "内存未见明显增长",
+    "later": "内存未见明显增长",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      1435852,
+      1446499
+    ],
+    "allocs": [
+      626,
+      626
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/mixed/10MiB",
+    "selected": false,
+    "start": "内存未见明显增长",
+    "later": "内存未见明显增长",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      4880246,
+      4962535
+    ],
+    "allocs": [
+      6561,
+      6561
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/history-typing-minimap-off/100KiB",
+    "selected": false,
+    "start": "内存未见明显增长",
+    "later": "内存未见明显增长",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      7195921,
+      7207614
+    ],
+    "allocs": [
+      2792,
+      2792
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/history-typing-minimap-on/100KiB",
+    "selected": false,
+    "start": "内存未见明显增长",
+    "later": "内存未见明显增长",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      63410020.5,
+      63208047
+    ],
+    "allocs": [
+      2810,
+      2810
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/history-replace-minimap-off/100KiB",
+    "selected": false,
+    "start": "内存未见明显增长",
+    "later": "内存未见明显增长",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      2840467,
+      2818587.5
+    ],
+    "allocs": [
+      1230,
+      1230
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/history-replace-minimap-on/100KiB",
+    "selected": false,
+    "start": "已有超预算",
+    "later": "已有超预算",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      4875726,
+      4868788
+    ],
+    "allocs": [
+      1263,
+      1263
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/history-branch-minimap-off/100KiB",
+    "selected": false,
+    "start": "内存未见明显增长",
+    "later": "内存未见明显增长",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      2537522.5,
+      2529369.5
+    ],
+    "allocs": [
+      953,
+      953
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/history-branch-minimap-on/100KiB",
+    "selected": false,
+    "start": "内存未见明显增长",
+    "later": "内存未见明显增长",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      4147274,
+      4168258.5
+    ],
+    "allocs": [
+      984,
+      984
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/history-undo-redo-minimap-off/100KiB",
+    "selected": false,
+    "start": "内存未见明显增长",
+    "later": "内存未见明显增长",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      2556305.5,
+      2561899.5
+    ],
+    "allocs": [
+      936,
+      936
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/history-undo-redo-minimap-on/100KiB",
+    "selected": false,
+    "start": "内存未见明显增长",
+    "later": "内存未见明显增长",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      4387412.5,
+      4395946
+    ],
+    "allocs": [
+      969,
+      969
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/history-close-multiple-minimap-off/100KiB",
+    "selected": false,
+    "start": "内存未见明显增长",
+    "later": "内存未见明显增长",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      3735359,
+      3749766.5
+    ],
+    "allocs": [
+      2286,
+      2286
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/history-close-multiple-minimap-on/100KiB",
+    "selected": false,
+    "start": "已有超预算",
+    "later": "已有超预算",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      5956137.5,
+      5977372
+    ],
+    "allocs": [
+      2349,
+      2349
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/history-typing-minimap-off/10MiB",
+    "selected": false,
+    "start": "内存未见明显增长",
+    "later": "内存未见明显增长",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      13400681,
+      13426440
+    ],
+    "allocs": [
+      9714,
+      9714
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/history-typing-minimap-on/10MiB",
+    "selected": false,
+    "start": "内存未见明显增长",
+    "later": "内存未见明显增长",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      67934027.5,
+      67751632
+    ],
+    "allocs": [
+      9732,
+      9732
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/history-replace-minimap-off/10MiB",
+    "selected": false,
+    "start": "已有超预算",
+    "later": "已有超预算",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      89266763.5,
+      86321861.5
+    ],
+    "allocs": [
+      53683,
+      53683
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/history-replace-minimap-on/10MiB",
+    "selected": false,
+    "start": "已有超预算",
+    "later": "已有超预算",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      90158361,
+      88207479
+    ],
+    "allocs": [
+      53716,
+      53716
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/history-branch-minimap-off/10MiB",
+    "selected": false,
+    "start": "已有超预算",
+    "later": "已有超预算",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      48511787.5,
+      47142808
+    ],
+    "allocs": [
+      30111,
+      30111
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/history-branch-minimap-on/10MiB",
+    "selected": false,
+    "start": "已有超预算",
+    "later": "已有超预算；分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      49687950,
+      48913025
+    ],
+    "allocs": [
+      30142,
+      30142
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/history-undo-redo-minimap-off/10MiB",
+    "selected": false,
+    "start": "已有超预算",
+    "later": "已有超预算；分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      49363266.5,
+      48060162.5
+    ],
+    "allocs": [
+      30086,
+      30086
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/history-undo-redo-minimap-on/10MiB",
+    "selected": false,
+    "start": "已有超预算",
+    "later": "已有超预算",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      50964578,
+      50183197.5
+    ],
+    "allocs": [
+      30119,
+      30119
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/history-close-multiple-minimap-off/10MiB",
+    "selected": true,
+    "start": "已有超预算；分配峰值增加；需复核",
+    "later": "已有超预算",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      81264194.5,
+      79292423.5
+    ],
+    "allocs": [
+      54792,
+      54780
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewMemory/history-close-multiple-minimap-on/10MiB",
+    "selected": false,
+    "start": "已有超预算",
+    "later": "已有超预算；分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      82349535,
+      80995076.5
+    ],
+    "allocs": [
+      54843,
+      54843
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewWrapSettle/100KiB",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      252670,
+      250762
+    ],
+    "allocs": [
+      626,
+      627
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewWrapSettle/10MiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      17872258,
+      17949980.5
+    ],
+    "allocs": [
+      2196,
+      2195.5
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewWorstFrame/open-wrap/100KiB",
+    "selected": true,
+    "start": "p99-ns 增长；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      301018,
+      306841.5
+    ],
+    "allocs": [
+      627,
+      628
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewWorstFrame/open-wrap/10MiB",
+    "selected": true,
+    "start": "p99-ns, worst-ns 增长；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      2547472,
+      2557849.5
+    ],
+    "allocs": [
+      616,
+      616
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewWorstFrame/resize-wrap/100KiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      148548,
+      149626
+    ],
+    "allocs": [
+      30,
+      30
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewWorstFrame/resize-wrap/10MiB",
+    "selected": true,
+    "start": "worst-ns 增长；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      38858,
+      38990.5
+    ],
+    "allocs": [
+      30,
+      30
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewWorstFrame/jump-wrap/100KiB",
+    "selected": true,
+    "start": "allocs/op 增长；分配峰值增加；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      40514,
+      41142
+    ],
+    "allocs": [
+      79,
+      79.5
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewWorstFrame/jump-wrap/10MiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      37194.5,
+      36978.5
+    ],
+    "allocs": [
+      70,
+      69
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewWorstFrame/jump/100KiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      36876.5,
+      37544
+    ],
+    "allocs": [
+      15,
+      15
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewWorstFrame/jump/10MiB",
+    "selected": true,
+    "start": "worst-ns 增长；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      28443.5,
+      28624
+    ],
+    "allocs": [
+      14,
+      14
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewWorstFrame/fold/100KiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      34513.5,
+      35090
+    ],
+    "allocs": [
+      40,
+      40
+    ]
+  },
+  {
+    "name": "BenchmarkEditorViewWorstFrame/fold/10MiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      26067,
+      26030
+    ],
+    "allocs": [
+      30,
+      30
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchOpenProject/tree/1000files",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "明显变慢；分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      11896148,
+      14739227.5
+    ],
+    "allocs": [
+      1900,
+      1949.5
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchOpenProject/tree/20000files",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      12530927.5,
+      12141830.5
+    ],
+    "allocs": [
+      1796,
+      1728
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchTreeExpand/folder100/1000rows",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      1284157.5,
+      1278654
+    ],
+    "allocs": [
+      675.5,
+      679
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchTreeExpand/folder100/20000rows",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      1294600,
+      1321284
+    ],
+    "allocs": [
+      1001,
+      1009
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchTreeSelect/click/1000rows",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "B/op, allocs/op 增长；需复核",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      1405772.5,
+      1617885.5
+    ],
+    "allocs": [
+      696.5,
+      733.5
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchTreeSelect/click/20000rows",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      1709115.5,
+      1617554
+    ],
+    "allocs": [
+      1132,
+      1102
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchTreeScroll/wheel/1000rows",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      254282,
+      261828
+    ],
+    "allocs": [
+      87,
+      88
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchTreeScroll/wheel/20000rows",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      257008.5,
+      260871
+    ],
+    "allocs": [
+      150.5,
+      150
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchSearch/warm/1000files",
+    "selected": true,
+    "start": "allocs/op 增长；分配峰值增加；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      9661329,
+      9740665
+    ],
+    "allocs": [
+      322,
+      317
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchSearch/cold/1000files",
+    "selected": true,
+    "start": "allocs/op 增长；分配峰值增加；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      15133612.5,
+      15127568
+    ],
+    "allocs": [
+      348,
+      343
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchSearch/warm/20000files",
+    "selected": true,
+    "start": "已有超预算；分配峰值增加；需复核",
+    "later": "已有超预算；分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      52780167,
+      52846812.5
+    ],
+    "allocs": [
+      615,
+      625
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchSearch/cold/20000files",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "allocs/op 增长；分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      165214552,
+      171015781
+    ],
+    "allocs": [
+      625,
+      631.5
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchOutputAppend/line/0lines",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "allocs/op 增长；分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      211870.5,
+      215182.5
+    ],
+    "allocs": [
+      108,
+      110
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchOutputAppend/line/4000lines",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "allocs/op 增长；分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      226549.5,
+      229219
+    ],
+    "allocs": [
+      134,
+      137
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchOutputAppend/64KiB/0lines",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      1736805.5,
+      1731473.5
+    ],
+    "allocs": [
+      2896,
+      2898
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchOutputAppend/64KiB/4000lines",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      1730172,
+      1731275.5
+    ],
+    "allocs": [
+      2882.5,
+      2885
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchType/plain/100KiB",
+    "selected": true,
+    "start": "allocs/op 增长；分配峰值增加；需复核",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      669450.5,
+      670708
+    ],
+    "allocs": [
+      151,
+      156
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchType/plain/10MiB",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      644788.5,
+      660951.5
+    ],
+    "allocs": [
+      138,
+      142.5
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchType/breakpoint/100KiB",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "allocs/op 增长；需复核",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      643346,
+      668164.5
+    ],
+    "allocs": [
+      152.5,
+      157.5
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchType/breakpoint/10MiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "B/op, allocs/op 增长；分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      639609,
+      657155
+    ],
+    "allocs": [
+      138.5,
+      141
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchType/breakpointBelow/100KiB",
+    "selected": true,
+    "start": "allocs/op 增长；分配峰值增加；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      676226.5,
+      681532.5
+    ],
+    "allocs": [
+      184.5,
+      183
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchType/breakpointBelow/10MiB",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      674956,
+      670999
+    ],
+    "allocs": [
+      171,
+      168
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchType/breakpointEnd/100KiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      674022.5,
+      678967
+    ],
+    "allocs": [
+      183,
+      183.5
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchType/breakpointEnd/10MiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      674719.5,
+      682326.5
+    ],
+    "allocs": [
+      170,
+      170
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchTypeLayers/window/100KiB",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      60356.5,
+      59485
+    ],
+    "allocs": [
+      58,
+      48
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchTypeLayers/window/10MiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "明显变慢；p95-ns 增长；分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      42260,
+      49187
+    ],
+    "allocs": [
+      23,
+      24
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchTypeLayers/workbench/100KiB",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "B/op, allocs/op, p95-ns 增长；分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      650210,
+      710521
+    ],
+    "allocs": [
+      151.5,
+      161.5
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchTypeLayers/workbench/10MiB",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "B/op, allocs/op, p95-ns 增长；分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      639205.5,
+      702169.5
+    ],
+    "allocs": [
+      136,
+      139
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchTypeLayers/console/100KiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      656513,
+      681719.5
+    ],
+    "allocs": [
+      261,
+      266
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchTypeLayers/console/10MiB",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "allocs/op 增长；分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      641741,
+      669183.5
+    ],
+    "allocs": [
+      249.5,
+      254
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchTypeLayers/output/100KiB",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      692680.5,
+      694878
+    ],
+    "allocs": [
+      299.5,
+      296
+    ]
+  },
+  {
+    "name": "BenchmarkWorkbenchTypeLayers/output/10MiB",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      660257,
+      697233.5
+    ],
+    "allocs": [
+      278.5,
+      285
+    ]
+  },
+  {
+    "name": "BenchmarkProjectTreeFirstExpand500",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      5090700.5,
+      5233529
+    ],
+    "allocs": [
+      3926.5,
+      3954
+    ]
+  },
+  {
+    "name": "BenchmarkGitLogAppend100/Projection/1000",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      4663081,
+      4822615
+    ],
+    "allocs": [
+      12064.5,
+      12064.5
+    ]
+  },
+  {
+    "name": "BenchmarkGitLogAppend100/Page/1000",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      4839094,
+      5032335.5
+    ],
+    "allocs": [
+      12252.5,
+      12255.5
+    ]
+  },
+  {
+    "name": "BenchmarkGitLogAppend100/Projection/5000",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      22149360.5,
+      23167905.5
+    ],
+    "allocs": [
+      55724.5,
+      55722.5
+    ]
+  },
+  {
+    "name": "BenchmarkGitLogAppend100/Page/5000",
+    "selected": true,
+    "start": "publish-ns/op 增长；分配峰值增加；需复核",
+    "later": "B/op 增长；分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      22484444,
+      23258109
+    ],
+    "allocs": [
+      55814.5,
+      55824.5
+    ]
+  },
+  {
+    "name": "BenchmarkGitLogAppend100/Projection/10000",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      43392304.5,
+      45433133.5
+    ],
+    "allocs": [
+      110351,
+      110347
+    ]
+  },
+  {
+    "name": "BenchmarkGitLogAppend100/Page/10000",
+    "selected": true,
+    "start": "publish-ns/op 增长；需复核",
+    "later": "publish-ns/op 增长；需复核",
+    "again": [
+      "publish-ns/op"
+    ],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      45353921,
+      46813171
+    ],
+    "allocs": [
+      110482.5,
+      110474
+    ]
+  },
+  {
+    "name": "BenchmarkLargeDocumentWindow/wheel/10MiB",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      404694.5,
+      490447
+    ],
+    "allocs": [
+      92,
+      111
+    ]
+  },
+  {
+    "name": "BenchmarkLargeDocumentWindow/fling/10MiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      974096.5,
+      983837
+    ],
+    "allocs": [
+      171,
+      171
+    ]
+  },
+  {
+    "name": "BenchmarkMarkdownEditing/selection/5actions",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      645345,
+      652818
+    ],
+    "allocs": [
+      252,
+      252.5
+    ]
+  },
+  {
+    "name": "BenchmarkMarkdownEditing/slashInput/6headings",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      692317.5,
+      688148
+    ],
+    "allocs": [
+      276,
+      276
+    ]
+  },
+  {
+    "name": "BenchmarkMarkdownEditing/slashPaint/13items",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      245306.5,
+      246310.5
+    ],
+    "allocs": [
+      73,
+      73
+    ]
+  },
+  {
+    "name": "BenchmarkChromeEditorScroll/default",
+    "selected": true,
+    "start": "B/op, allocs/op 增长；分配峰值增加；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      367625,
+      380693
+    ],
+    "allocs": [
+      76.5,
+      77
+    ]
+  },
+  {
+    "name": "BenchmarkChromeEditorScroll/rebound",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      369830,
+      381530.5
+    ],
+    "allocs": [
+      75.5,
+      77.5
+    ]
+  },
+  {
+    "name": "BenchmarkLargeDocumentEncoding/read/gbk/64MiB",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      334734333.5,
+      337752583
+    ],
+    "allocs": [
+      40132,
+      40135.5
+    ]
+  },
+  {
+    "name": "BenchmarkLargeDocumentEncoding/firstFrame/gbk/64MiB",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      344641021,
+      353994353.5
+    ],
+    "allocs": [
+      48302,
+      48835.5
+    ]
+  },
+  {
+    "name": "BenchmarkLargeDocumentEncoding/write/gbk/64MiB",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      1439643958.5,
+      1467531604
+    ],
+    "allocs": [
+      1452,
+      1447
+    ]
+  },
+  {
+    "name": "BenchmarkLargeDocumentEncoding/read/utf-16le/64MiB",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      412735625,
+      440600229.5
+    ],
+    "allocs": [
+      41295.5,
+      41297
+    ]
+  },
+  {
+    "name": "BenchmarkLargeDocumentEncoding/firstFrame/utf-16le/64MiB",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      425187708.5,
+      435715208.5
+    ],
+    "allocs": [
+      49860,
+      49694
+    ]
+  },
+  {
+    "name": "BenchmarkLargeDocumentEncoding/write/utf-16le/64MiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      477772604,
+      483403500.5
+    ],
+    "allocs": [
+      1462,
+      1457.5
+    ]
+  },
+  {
+    "name": "BenchmarkLargeDocumentEncoding/read/utf-8-bom/64MiB",
+    "selected": true,
+    "start": "明显变慢；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      66623125,
+      71727729
+    ],
+    "allocs": [
+      38770,
+      38755.5
+    ]
+  },
+  {
+    "name": "BenchmarkLargeDocumentEncoding/firstFrame/utf-8-bom/64MiB",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      85208146.5,
+      87456791.5
+    ],
+    "allocs": [
+      45562,
+      45744
+    ]
+  },
+  {
+    "name": "BenchmarkLargeDocumentEncoding/write/utf-8-bom/64MiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      28582542,
+      28910500.5
+    ],
+    "allocs": [
+      99,
+      110
+    ]
+  },
+  {
+    "name": "BenchmarkCoreCommand/GitStatus/2000files",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "明显变慢；分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      9913898.5,
+      12145800.5
+    ],
+    "allocs": [
+      185.5,
+      184
+    ]
+  },
+  {
+    "name": "BenchmarkCoreCommand/GitDiff/2000lines",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "明显变慢；分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      9456079,
+      13047055.5
+    ],
+    "allocs": [
+      12790,
+      12789
+    ]
+  },
+  {
+    "name": "BenchmarkCoreCommand/GitHistoryPage/100",
+    "selected": true,
+    "start": "allocs/op 增长；分配峰值增加；需复核",
+    "later": "明显变慢；需复核",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      8552798,
+      9873038.5
+    ],
+    "allocs": [
+      473,
+      447.5
+    ]
+  },
+  {
+    "name": "BenchmarkCoreCommand/GitCommitFiles",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "明显变慢；B/op 增长；需复核",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      4628111.5,
+      15887653.5
+    ],
+    "allocs": [
+      19,
+      19
+    ]
+  },
+  {
+    "name": "BenchmarkCoreCommand/GitReferences/100",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      30878777,
+      34674964.5
+    ],
+    "allocs": [
+      242,
+      242
+    ]
+  },
+  {
+    "name": "BenchmarkCoreCommand/GitBlame/2000lines",
+    "selected": true,
+    "start": "明显变慢；分配峰值增加；需复核",
+    "later": "明显变慢；需复核",
+    "again": [
+      "ns/op"
+    ],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      41752375,
+      50585010
+    ],
+    "allocs": [
+      38,
+      42
+    ]
+  },
+  {
+    "name": "BenchmarkCoreCommand/GitGraph/5000",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      20242444,
+      21652189.5
+    ],
+    "allocs": [
+      49606,
+      49605.5
+    ]
+  },
+  {
+    "name": "BenchmarkCoreCommand/ListDirectories/2000files",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      11283013,
+      11797879
+    ],
+    "allocs": [
+      4230,
+      4231.5
+    ]
+  },
+  {
+    "name": "BenchmarkCoreCommand/ReadFile/2000lines",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      197147.5,
+      201127
+    ],
+    "allocs": [
+      22,
+      22
+    ]
+  },
+  {
+    "name": "BenchmarkCoreCommand/ProjectTreeRows/20000",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      8018690.5,
+      8897281.5
+    ],
+    "allocs": [
+      119.5,
+      119
+    ]
+  },
+  {
+    "name": "BenchmarkCoreCommand/MarkdownEditPlan",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      7696.5,
+      7968.5
+    ],
+    "allocs": [
+      20,
+      20
+    ]
+  },
+  {
+    "name": "BenchmarkCoreCommand/MarkdownOutline/500",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      2232572.5,
+      2352538.5
+    ],
+    "allocs": [
+      531,
+      531
+    ]
+  },
+  {
+    "name": "BenchmarkCoreCommand/ClassifyNavigationTarget",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      6757,
+      7218.5
+    ],
+    "allocs": [
+      18,
+      18
+    ]
+  },
+  {
+    "name": "BenchmarkCoreCommand/HoverDoc",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      220552,
+      231508.5
+    ],
+    "allocs": [
+      283.5,
+      283
+    ]
+  },
+  {
+    "name": "BenchmarkCoreCommand/MergeCompletions/4000",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      321761,
+      327992.5
+    ],
+    "allocs": [
+      36,
+      36
+    ]
+  },
+  {
+    "name": "BenchmarkCoreToggleLineComment/100KiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      257655,
+      249244.5
+    ],
+    "allocs": [
+      15,
+      15
+    ]
+  },
+  {
+    "name": "BenchmarkCoreToggleLineComment/1MiB",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      2664667.5,
+      2721165
+    ],
+    "allocs": [
+      20,
+      20.5
+    ]
+  },
+  {
+    "name": "BenchmarkCoreToggleLineComment/8MiB",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      23211164,
+      23779495
+    ],
+    "allocs": [
+      24,
+      28.5
+    ]
+  },
+  {
+    "name": "BenchmarkOutputEncodingBridge/ascii/4096/text",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      2809207,
+      2906299
+    ],
+    "allocs": [
+      1523,
+      1523
+    ]
+  },
+  {
+    "name": "BenchmarkOutputEncodingBridge/ascii/4096/bytes",
+    "selected": true,
+    "start": "明显变慢；需复核",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      3305405.5,
+      3483047.5
+    ],
+    "allocs": [
+      1658,
+      1663.5
+    ]
+  },
+  {
+    "name": "BenchmarkOutputEncodingBridge/ascii/32768/text",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      2564721.5,
+      2672586.5
+    ],
+    "allocs": [
+      243.5,
+      242
+    ]
+  },
+  {
+    "name": "BenchmarkOutputEncodingBridge/ascii/32768/bytes",
+    "selected": true,
+    "start": "明显变慢；分配峰值增加；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      3038180.5,
+      3132355
+    ],
+    "allocs": [
+      268,
+      267.5
+    ]
+  },
+  {
+    "name": "BenchmarkOutputEncodingBridge/utf8/4096/text",
+    "selected": true,
+    "start": "明显变慢；需复核",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      3177243,
+      3211915.5
+    ],
+    "allocs": [
+      1514,
+      1514.5
+    ]
+  },
+  {
+    "name": "BenchmarkOutputEncodingBridge/utf8/4096/bytes",
+    "selected": true,
+    "start": "明显变慢；需复核",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      3680040,
+      3710918
+    ],
+    "allocs": [
+      1649,
+      1649.5
+    ]
+  },
+  {
+    "name": "BenchmarkOutputEncodingBridge/utf8/32768/text",
+    "selected": true,
+    "start": "明显变慢；需复核",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      2887244,
+      2892880.5
+    ],
+    "allocs": [
+      245,
+      243
+    ]
+  },
+  {
+    "name": "BenchmarkOutputEncodingBridge/utf8/32768/bytes",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      3251369.5,
+      3342211
+    ],
+    "allocs": [
+      269.5,
+      268
+    ]
+  },
+  {
+    "name": "BenchmarkOutputEncodingBridge/mixed-1pct-gbk/4096/bytes",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      3681103.5,
+      3768221.5
+    ],
+    "allocs": [
+      1651,
+      1649
+    ]
+  },
+  {
+    "name": "BenchmarkOutputEncodingBridge/mixed-1pct-gbk/32768/bytes",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      3277765,
+      3374465.5
+    ],
+    "allocs": [
+      267,
+      267
+    ]
+  },
+  {
+    "name": "BenchmarkOutputEncodingBridge/gbk/4096/bytes",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      3882461,
+      4023530
+    ],
+    "allocs": [
+      1654.5,
+      1655.5
+    ]
+  },
+  {
+    "name": "BenchmarkOutputEncodingBridge/gbk/32768/bytes",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      3478076,
+      3698101
+    ],
+    "allocs": [
+      265.5,
+      265
+    ]
+  },
+  {
+    "name": "BenchmarkRankNamesMarketplace1000",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      2248661.5,
+      2313491.5
+    ],
+    "allocs": [
+      30,
+      29.5
+    ]
+  },
+  {
+    "name": "BenchmarkEverywhereSearchIndex/warm",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      5380670.5,
+      5633051.5
+    ],
+    "allocs": [
+      135.5,
+      135.5
+    ]
+  },
+  {
+    "name": "BenchmarkEverywhereSearchIndex/rebuild",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "明显变慢；需复核",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      14515250,
+      17241380
+    ],
+    "allocs": [
+      152,
+      148
+    ]
+  },
+  {
+    "name": "BenchmarkWorkspaceSearchIndex/warm",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      5811402,
+      6120608
+    ],
+    "allocs": [
+      343,
+      344
+    ]
+  },
+  {
+    "name": "BenchmarkWorkspaceSearchIndex/rebuild",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      36462760,
+      39946172.5
+    ],
+    "allocs": [
+      373,
+      357
+    ]
+  },
+  {
+    "name": "BenchmarkTokenizeJava",
+    "selected": true,
+    "start": "allocs/op 增长；分配峰值增加；需复核",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      621288,
+      644507.5
+    ],
+    "allocs": [
+      116.5,
+      117.5
+    ]
+  },
+  {
+    "name": "BenchmarkPluginNativeView/Open/inside/2000rows",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      3800794.5,
+      3329933
+    ],
+    "allocs": [
+      862.5,
+      862
+    ]
+  },
+  {
+    "name": "BenchmarkPluginNativeView/Paint/inside/2000rows",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      76657,
+      78569.5
+    ],
+    "allocs": [
+      455,
+      455
+    ]
+  },
+  {
+    "name": "BenchmarkPluginNativeView/Scroll/inside/2000rows",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      122193,
+      125783
+    ],
+    "allocs": [
+      717,
+      721
+    ]
+  },
+  {
+    "name": "BenchmarkPluginNativeView/Key/inside/2000rows",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      107551,
+      112775
+    ],
+    "allocs": [
+      484,
+      484
+    ]
+  },
+  {
+    "name": "BenchmarkPluginNativeView/Open/process/2000rows",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      10705774,
+      11360846
+    ],
+    "allocs": [
+      1501.5,
+      1501.5
+    ]
+  },
+  {
+    "name": "BenchmarkPluginNativeView/Paint/process/2000rows",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      84847,
+      89794.5
+    ],
+    "allocs": [
+      460,
+      460
+    ]
+  },
+  {
+    "name": "BenchmarkPluginNativeView/Scroll/process/2000rows",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      226251,
+      235199
+    ],
+    "allocs": [
+      996,
+      995.5
+    ]
+  },
+  {
+    "name": "BenchmarkPluginNativeView/Key/process/2000rows",
+    "selected": false,
+    "start": "阈值内/可能波动",
+    "later": "阈值内/可能波动",
+    "again": [],
+    "failure": false,
+    "peak": false,
+    "ns": [
+      282057.5,
+      292714
+    ],
+    "allocs": [
+      935,
+      935
+    ]
+  },
+  {
+    "name": "BenchmarkWriteCJKText",
+    "selected": true,
+    "start": "分配峰值增加；需复核",
+    "later": "B/op, allocs/op 增长；分配峰值增加；需复核",
+    "again": [],
+    "failure": false,
+    "peak": true,
+    "ns": [
+      692753,
+      729835
+    ],
+    "allocs": [
+      28.5,
+      30
+    ]
+  }
+]
