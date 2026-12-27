@@ -1,0 +1,31 @@
+{
+  "sha": "caa963d63e73f91c701f40ceff2119be4b55ec2c",
+  "core": "420af5119ffd6c3cd192693e772128746b7cf7ee",
+  "repository": "https://github.com/Lithe-IDEA/Lithe-core-rust.git",
+  "go": "go version go1.27.5 darwin/arm64",
+  "rust": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
+  "viva": "github.com/Lithe-IDEA/viva@v0.7.2-0.20261227015248-a8f0334d6f3b",
+  "terminalViva": "github.com/Lithe-IDEA/viva@v0.7.2-0.20261226091543-5c199150ab9d",
+  "limn": "github.com/ekesti/limn@v0.9.0",
+  "profile": "release",
+  "editor": "ea935dfb28525b97bbf14590372c9e8392b69f214d8831432adfaf766b97128f",
+  "workbench": "262e0174abe7d0326679875a167e36c8f460ba37c098ba183a605d376c4515a4",
+  "machine": "Apple M5 (darwin/arm64, GOMAXPROCS=2)",
+  "goFlags": "-p=1 -ldflags=-w -gcflags=all=-dwarf=false",
+  "files": {
+    "editor.txt": "7afbeb00150c04b01cff1ede78572a4ea0867923a69254c02055c1632b2d7db8",
+    "workbench.txt": "a8c373215d53b5fd46adf2914701cab629bf8aa6acd13ce34e270704a9ba3053",
+    "special.txt": "ba62223691c42f795f1bc9f6808111cd9f5436859580c34779cb556c00e1fed2",
+    "encoding.txt": "3d9990f7c90c52f4d82b7421974abd746d8c73af383235dd33aa289765c2c0df",
+    "modules.txt": "0528e7298201d96d8a2de196fce692e8c7509ee2508ec5ba4c06820cae0bcaf8",
+    "agentManager.txt": "c98ba3432934ddbe27a3431beb2345ba8896097c63e5bdb618f077853efc49a8",
+    "terminal.txt": "c060c82277aa712c9b6a7cb553ff4bd4253c4691724bc93c47995c4123aa9117",
+    "checks.jsonl": "c3bca8a581ad18b488b12d8dd6939c0d9109bb3c003b3cbac3ca5b1358e95936",
+    "history-1.txt": "7250cd2e20e48c2f0e3c6619af06c73cc45ccdecb1b8b2e95e97cf3075e227e4",
+    "history-2.txt": "8c9a65b7690605abe21aa74bdfacb44773e378c5687712bee7c7bfc6364de873",
+    "history-3.txt": "7fd2d1b237d8dd37963109c51e22189774635247b8a0a0f4d3b4ee198edf5e42",
+    "history-4.txt": "e94471846628fdc8da246f313e26b8d28bf02e28139f739d19d052dab2d36ecb",
+    "history-5.txt": "e35ec67cfdc30a88504e20c7aab33cea618f524e86dda3f262c52f39fd147a4d",
+    "history-6.txt": "b40cda4644ac91885bd2f55269f0e9e6a280137b22cace39077520d1bbb4224f"
+  }
+}

@@ -1,0 +1,186 @@
+goos: darwin
+goarch: arm64
+pkg: lithe.local/mottyterminal/internal/term
+cpu: Apple M5
+BenchmarkWritePlainText-2                      	    1326	    164509 ns/op	       619.7 cpu-MB/s	    164593 cpu-ns/op	     937 B/op	       7 allocs/op
+BenchmarkWritePlainText-2                      	    1653	    143482 ns/op	       710.9 cpu-MB/s	    143478 cpu-ns/op	     752 B/op	       6 allocs/op
+BenchmarkWritePlainText-2                      	    1668	    143200 ns/op	       712.2 cpu-MB/s	    143217 cpu-ns/op	     745 B/op	       5 allocs/op
+BenchmarkWritePlainText-2                      	    1651	    144017 ns/op	       708.2 cpu-MB/s	    144035 cpu-ns/op	     753 B/op	       6 allocs/op
+BenchmarkWritePlainText-2                      	    1659	    143694 ns/op	       709.7 cpu-MB/s	    143731 cpu-ns/op	     749 B/op	       6 allocs/op
+BenchmarkWritePlainText-2                      	    1659	    143393 ns/op	       711.2 cpu-MB/s	    143420 cpu-ns/op	     749 B/op	       6 allocs/op
+BenchmarkWriteColoredText-2                    	     498	    481329 ns/op	       249.3 cpu-MB/s	    481418 cpu-ns/op	    2334 B/op	      20 allocs/op
+BenchmarkWriteColoredText-2                    	     500	    483782 ns/op	       248.0 cpu-MB/s	    483910 cpu-ns/op	    2324 B/op	      20 allocs/op
+BenchmarkWriteColoredText-2                    	     496	    483772 ns/op	       248.0 cpu-MB/s	    483873 cpu-ns/op	    2343 B/op	      20 allocs/op
+BenchmarkWriteColoredText-2                    	     500	    483250 ns/op	       248.3 cpu-MB/s	    483318 cpu-ns/op	    2324 B/op	      20 allocs/op
+BenchmarkWriteColoredText-2                    	     492	    485792 ns/op	       247.0 cpu-MB/s	    485898 cpu-ns/op	    2362 B/op	      20 allocs/op
+BenchmarkWriteColoredText-2                    	     494	    483179 ns/op	       248.3 cpu-MB/s	    483261 cpu-ns/op	    2352 B/op	      20 allocs/op
+BenchmarkWriteCJKText-2                        	     342	    698291 ns/op	       282.1 cpu-MB/s	    698450 cpu-ns/op	    3873 B/op	      29 allocs/op
+BenchmarkWriteCJKText-2                        	     343	    697148 ns/op	       282.5 cpu-MB/s	    697259 cpu-ns/op	    3862 B/op	      29 allocs/op
+BenchmarkWriteCJKText-2                        	     344	    697702 ns/op	       282.3 cpu-MB/s	    697831 cpu-ns/op	    3850 B/op	      29 allocs/op
+BenchmarkWriteCJKText-2                        	     344	    695958 ns/op	       283.0 cpu-MB/s	    696099 cpu-ns/op	    3850 B/op	      29 allocs/op
+BenchmarkWriteCJKText-2                        	     345	    694687 ns/op	       283.5 cpu-MB/s	    694794 cpu-ns/op	    3839 B/op	      29 allocs/op
+BenchmarkWriteCJKText-2                        	     346	    695820 ns/op	       283.1 cpu-MB/s	    695939 cpu-ns/op	    3828 B/op	      28 allocs/op
+BenchmarkWriteScrollback-2                     	     267	    891764 ns/op	       144.5 cpu-MB/s	    891861 cpu-ns/op	    2815 B/op	      59 allocs/op
+BenchmarkWriteScrollback-2                     	     267	    887013 ns/op	       145.3 cpu-MB/s	    886891 cpu-ns/op	    2815 B/op	      59 allocs/op
+BenchmarkWriteScrollback-2                     	     272	    877183 ns/op	       146.9 cpu-MB/s	    877592 cpu-ns/op	    2763 B/op	      58 allocs/op
+BenchmarkWriteScrollback-2                     	     272	    877532 ns/op	       146.8 cpu-MB/s	    877794 cpu-ns/op	    2763 B/op	      58 allocs/op
+BenchmarkWriteScrollback-2                     	     272	    877870 ns/op	       146.8 cpu-MB/s	    878044 cpu-ns/op	    2763 B/op	      58 allocs/op
+BenchmarkWriteScrollback-2                     	     272	    876367 ns/op	       147.0 cpu-MB/s	    876607 cpu-ns/op	    2763 B/op	      58 allocs/op
+BenchmarkWriteScrollbackWide-2                 	      64	   3407017 ns/op	       709.8 cpu-MB/s	   3409391 cpu-ns/op	   20682 B/op	     156 allocs/op
+BenchmarkWriteScrollbackWide-2                 	      64	   3396851 ns/op	       711.9 cpu-MB/s	   3399156 cpu-ns/op	   20682 B/op	     156 allocs/op
+BenchmarkWriteScrollbackWide-2                 	      64	   3391738 ns/op	       713.1 cpu-MB/s	   3393438 cpu-ns/op	   20682 B/op	     156 allocs/op
+BenchmarkWriteScrollbackWide-2                 	      63	   3388302 ns/op	       714.0 cpu-MB/s	   3389524 cpu-ns/op	   21010 B/op	     158 allocs/op
+BenchmarkWriteScrollbackWide-2                 	      64	   3394730 ns/op	       712.4 cpu-MB/s	   3396797 cpu-ns/op	   20682 B/op	     156 allocs/op
+BenchmarkWriteScrollbackWide-2                 	      66	   3378990 ns/op	       715.8 cpu-MB/s	   3380985 cpu-ns/op	   20055 B/op	     151 allocs/op
+BenchmarkWriteFullScreenRedraw-2               	   30055	      8038 ns/op	       312.7 cpu-MB/s	      8039 cpu-ns/op	       0 B/op	       0 allocs/op
+BenchmarkWriteFullScreenRedraw-2               	   29803	      8035 ns/op	       312.7 cpu-MB/s	      8039 cpu-ns/op	       0 B/op	       0 allocs/op
+BenchmarkWriteFullScreenRedraw-2               	   29818	      8028 ns/op	       313.1 cpu-MB/s	      8030 cpu-ns/op	       0 B/op	       0 allocs/op
+BenchmarkWriteFullScreenRedraw-2               	   29864	      8012 ns/op	       313.7 cpu-MB/s	      8014 cpu-ns/op	       0 B/op	       0 allocs/op
+BenchmarkWriteFullScreenRedraw-2               	   29940	      8057 ns/op	       311.9 cpu-MB/s	      8059 cpu-ns/op	       0 B/op	       0 allocs/op
+BenchmarkWriteFullScreenRedraw-2               	   29658	      8067 ns/op	       311.6 cpu-MB/s	      8069 cpu-ns/op	       0 B/op	       0 allocs/op
+BenchmarkWriteFullScreenRedrawStamped-2        	   29623	      8062 ns/op	       311.7 cpu-MB/s	      8064 cpu-ns/op	       0 B/op	       0 allocs/op
+BenchmarkWriteFullScreenRedrawStamped-2        	   29780	      8022 ns/op	       313.3 cpu-MB/s	      8024 cpu-ns/op	       0 B/op	       0 allocs/op
+BenchmarkWriteFullScreenRedrawStamped-2        	   30044	      8002 ns/op	       314.1 cpu-MB/s	      8005 cpu-ns/op	       0 B/op	       0 allocs/op
+BenchmarkWriteFullScreenRedrawStamped-2        	   28671	      8327 ns/op	       303.0 cpu-MB/s	      8296 cpu-ns/op	       0 B/op	       0 allocs/op
+BenchmarkWriteFullScreenRedrawStamped-2        	   30483	      7925 ns/op	       317.2 cpu-MB/s	      7927 cpu-ns/op	       0 B/op	       0 allocs/op
+BenchmarkWriteFullScreenRedrawStamped-2        	   29859	      7971 ns/op	       315.5 cpu-MB/s	      7970 cpu-ns/op	       0 B/op	       0 allocs/op
+BenchmarkRow-2                                 	  534574	       438.3 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRow-2                                 	  545888	       436.4 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRow-2                                 	  548372	       437.6 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRow-2                                 	  544711	       439.6 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRow-2                                 	  546945	       436.4 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRow-2                                 	  548586	       449.6 ns/op	       0 B/op	       0 allocs/op
+BenchmarkOSC52ClipboardWrite-2                 	 2763064	        86.21 ns/op	      16 B/op	       1 allocs/op
+BenchmarkOSC52ClipboardWrite-2                 	 2814372	        85.42 ns/op	      16 B/op	       1 allocs/op
+BenchmarkOSC52ClipboardWrite-2                 	 2838932	        85.29 ns/op	      16 B/op	       1 allocs/op
+BenchmarkOSC52ClipboardWrite-2                 	 2820787	        85.73 ns/op	      16 B/op	       1 allocs/op
+BenchmarkOSC52ClipboardWrite-2                 	 2797405	        90.84 ns/op	      16 B/op	       1 allocs/op
+BenchmarkOSC52ClipboardWrite-2                 	 2880708	        88.14 ns/op	      16 B/op	       1 allocs/op
+BenchmarkLogicalLineNumbersLargeScrollback/live-2         	 5240812	        45.68 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLogicalLineNumbersLargeScrollback/live-2         	 5305044	        46.26 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLogicalLineNumbersLargeScrollback/live-2         	 5424969	        44.21 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLogicalLineNumbersLargeScrollback/live-2         	 5431071	        44.17 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLogicalLineNumbersLargeScrollback/live-2         	 5433920	        45.30 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLogicalLineNumbersLargeScrollback/live-2         	 5285654	        46.91 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLogicalLineNumbersLargeScrollback/scrolled-2     	 5506612	        43.68 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLogicalLineNumbersLargeScrollback/scrolled-2     	 5528478	        43.53 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLogicalLineNumbersLargeScrollback/scrolled-2     	 5523658	        43.51 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLogicalLineNumbersLargeScrollback/scrolled-2     	 5528955	        43.47 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLogicalLineNumbersLargeScrollback/scrolled-2     	 5512800	        44.75 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLogicalLineNumbersLargeScrollback/scrolled-2     	 5282959	        46.23 ns/op	       0 B/op	       0 allocs/op
+BenchmarkDecodeImage/png/1024-2                           	      28	   7892308 ns/op	   2.73 MB/s	 8450400 B/op	      23 allocs/op
+BenchmarkDecodeImage/png/1024-2                           	      31	   7766224 ns/op	   2.78 MB/s	 8450400 B/op	      23 allocs/op
+BenchmarkDecodeImage/png/1024-2                           	      31	   7344573 ns/op	   2.94 MB/s	 8450403 B/op	      23 allocs/op
+BenchmarkDecodeImage/png/1024-2                           	      32	   7342902 ns/op	   2.94 MB/s	 8450400 B/op	      23 allocs/op
+BenchmarkDecodeImage/png/1024-2                           	      31	   7344017 ns/op	   2.94 MB/s	 8450400 B/op	      23 allocs/op
+BenchmarkDecodeImage/png/1024-2                           	      32	   7348470 ns/op	   2.94 MB/s	 8450566 B/op	      23 allocs/op
+BenchmarkDecodeImage/png/2048-2                           	       7	  29774101 ns/op	   2.77 MB/s	33622880 B/op	      23 allocs/op
+BenchmarkDecodeImage/png/2048-2                           	       7	  29786851 ns/op	   2.77 MB/s	33622880 B/op	      23 allocs/op
+BenchmarkDecodeImage/png/2048-2                           	       7	  30031637 ns/op	   2.75 MB/s	33622880 B/op	      23 allocs/op
+BenchmarkDecodeImage/png/2048-2                           	       7	  30451607 ns/op	   2.71 MB/s	33622880 B/op	      23 allocs/op
+BenchmarkDecodeImage/png/2048-2                           	       7	  29748149 ns/op	   2.77 MB/s	33622880 B/op	      23 allocs/op
+BenchmarkDecodeImage/png/2048-2                           	       7	  30362500 ns/op	   2.72 MB/s	33622896 B/op	      23 allocs/op
+BenchmarkDecodeImage/jpeg/1024-2                          	      21	  10606179 ns/op	  32.36 MB/s	 5803040 B/op	      12 allocs/op
+BenchmarkDecodeImage/jpeg/1024-2                          	      21	  10547504 ns/op	  32.54 MB/s	 5803045 B/op	      12 allocs/op
+BenchmarkDecodeImage/jpeg/1024-2                          	      21	  10546558 ns/op	  32.54 MB/s	 5803040 B/op	      12 allocs/op
+BenchmarkDecodeImage/jpeg/1024-2                          	      22	  10527064 ns/op	  32.60 MB/s	 5803045 B/op	      12 allocs/op
+BenchmarkDecodeImage/jpeg/1024-2                          	      21	  10523605 ns/op	  32.61 MB/s	 5803045 B/op	      12 allocs/op
+BenchmarkDecodeImage/jpeg/1024-2                          	      22	  10546705 ns/op	  32.54 MB/s	 5803040 B/op	      12 allocs/op
+BenchmarkDecodeImage/jpeg/2048-2                          	       5	  41999700 ns/op	  32.64 MB/s	23104560 B/op	      13 allocs/op
+BenchmarkDecodeImage/jpeg/2048-2                          	       5	  42002233 ns/op	  32.64 MB/s	23104560 B/op	      13 allocs/op
+BenchmarkDecodeImage/jpeg/2048-2                          	       5	  41927842 ns/op	  32.70 MB/s	23104560 B/op	      13 allocs/op
+BenchmarkDecodeImage/jpeg/2048-2                          	       5	  41763483 ns/op	  32.82 MB/s	23104560 B/op	      13 allocs/op
+BenchmarkDecodeImage/jpeg/2048-2                          	       5	  41883517 ns/op	  32.73 MB/s	23104560 B/op	      13 allocs/op
+BenchmarkDecodeImage/jpeg/2048-2                          	       5	  41859192 ns/op	  32.75 MB/s	23104560 B/op	      13 allocs/op
+BenchmarkImagesUnused-2                                   	148153749	         1.620 ns/op	       0 B/op	       0 allocs/op
+BenchmarkImagesUnused-2                                   	148216537	         1.619 ns/op	       0 B/op	       0 allocs/op
+BenchmarkImagesUnused-2                                   	148266363	         1.619 ns/op	       0 B/op	       0 allocs/op
+BenchmarkImagesUnused-2                                   	148433866	         1.617 ns/op	       0 B/op	       0 allocs/op
+BenchmarkImagesUnused-2                                   	148545759	         1.616 ns/op	       0 B/op	       0 allocs/op
+BenchmarkImagesUnused-2                                   	148400787	         1.618 ns/op	       0 B/op	       0 allocs/op
+BenchmarkEncodeKittyKey-2                                 	 5713876	        41.65 ns/op	      32 B/op	       3 allocs/op
+BenchmarkEncodeKittyKey-2                                 	 5836551	        41.40 ns/op	      32 B/op	       3 allocs/op
+BenchmarkEncodeKittyKey-2                                 	 5876140	        41.50 ns/op	      32 B/op	       3 allocs/op
+BenchmarkEncodeKittyKey-2                                 	 5792204	        41.40 ns/op	      32 B/op	       3 allocs/op
+BenchmarkEncodeKittyKey-2                                 	 5702314	        41.52 ns/op	      32 B/op	       3 allocs/op
+BenchmarkEncodeKittyKey-2                                 	 5809941	        41.35 ns/op	      32 B/op	       3 allocs/op
+BenchmarkLinksAtScrollback-2                              	 4511143	        51.79 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLinksAtScrollback-2                              	 4637942	        51.31 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLinksAtScrollback-2                              	 4615143	        51.26 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLinksAtScrollback-2                              	 4652676	        54.10 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLinksAtScrollback-2                              	 4549708	        53.37 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLinksAtScrollback-2                              	 4553521	        53.48 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLinksScrollback-2                                	     164	   1448616 ns/op	 4480183 B/op	    5000 allocs/op
+BenchmarkLinksScrollback-2                                	     165	   1462424 ns/op	 4480189 B/op	    5000 allocs/op
+BenchmarkLinksScrollback-2                                	     164	   1445236 ns/op	 4480190 B/op	    5000 allocs/op
+BenchmarkLinksScrollback-2                                	     154	   1526311 ns/op	 4480204 B/op	    5000 allocs/op
+BenchmarkLinksScrollback-2                                	     164	   1453315 ns/op	 4480186 B/op	    5000 allocs/op
+BenchmarkLinksScrollback-2                                	     164	   1467015 ns/op	 4480197 B/op	    5000 allocs/op
+BenchmarkLinksScrollbackOneMatch-2                        	     164	   1464616 ns/op	 4480250 B/op	    5001 allocs/op
+BenchmarkLinksScrollbackOneMatch-2                        	     159	   1634249 ns/op	 4480264 B/op	    5001 allocs/op
+BenchmarkLinksScrollbackOneMatch-2                        	     160	   1470137 ns/op	 4480261 B/op	    5001 allocs/op
+BenchmarkLinksScrollbackOneMatch-2                        	     164	   1454259 ns/op	 4480247 B/op	    5001 allocs/op
+BenchmarkLinksScrollbackOneMatch-2                        	     164	   1454366 ns/op	 4480249 B/op	    5001 allocs/op
+BenchmarkLinksScrollbackOneMatch-2                        	     164	   1459214 ns/op	 4480252 B/op	    5001 allocs/op
+BenchmarkLinksResultLimit-2                               	   50253	      4660 ns/op	    1024 B/op	      16 allocs/op
+BenchmarkLinksResultLimit-2                               	   52261	      4636 ns/op	    1024 B/op	      16 allocs/op
+BenchmarkLinksResultLimit-2                               	   52107	      4619 ns/op	    1024 B/op	      16 allocs/op
+BenchmarkLinksResultLimit-2                               	   51523	      4627 ns/op	    1024 B/op	      16 allocs/op
+BenchmarkLinksResultLimit-2                               	   51892	      4628 ns/op	    1024 B/op	      16 allocs/op
+BenchmarkLinksResultLimit-2                               	   52011	      4629 ns/op	    1024 B/op	      16 allocs/op
+BenchmarkLinksOSC8Scrollback-2                            	  370479	       646.2 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLinksOSC8Scrollback-2                            	  355870	       648.1 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLinksOSC8Scrollback-2                            	  379713	       645.5 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLinksOSC8Scrollback-2                            	  368068	       642.6 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLinksOSC8Scrollback-2                            	  377704	       641.9 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLinksOSC8Scrollback-2                            	  356666	       647.1 ns/op	       0 B/op	       0 allocs/op
+BenchmarkAppendMouse-2                                    	17017353	        14.24 ns/op	       0 B/op	       0 allocs/op
+BenchmarkAppendMouse-2                                    	17335352	        14.19 ns/op	       0 B/op	       0 allocs/op
+BenchmarkAppendMouse-2                                    	16564242	        14.14 ns/op	       0 B/op	       0 allocs/op
+BenchmarkAppendMouse-2                                    	16550202	        14.21 ns/op	       0 B/op	       0 allocs/op
+BenchmarkAppendMouse-2                                    	17259718	        14.23 ns/op	       0 B/op	       0 allocs/op
+BenchmarkAppendMouse-2                                    	18527804	        12.88 ns/op	       0 B/op	       0 allocs/op
+BenchmarkFillHistory-2                                    	     129	   1840351 ns/op	 2660609 B/op	   20166 allocs/op
+BenchmarkFillHistory-2                                    	     130	   1828864 ns/op	 2660608 B/op	   20166 allocs/op
+BenchmarkFillHistory-2                                    	     130	   1822094 ns/op	 2660610 B/op	   20166 allocs/op
+BenchmarkFillHistory-2                                    	     130	   1827609 ns/op	 2660608 B/op	   20166 allocs/op
+BenchmarkFillHistory-2                                    	     130	   1833569 ns/op	 2660610 B/op	   20166 allocs/op
+BenchmarkFillHistory-2                                    	     128	   1850174 ns/op	 2660608 B/op	   20166 allocs/op
+BenchmarkResizeHistory-2                                  	     129	   1817769 ns/op	 2646156 B/op	   15272 allocs/op
+BenchmarkResizeHistory-2                                  	     130	   1814051 ns/op	 2643653 B/op	   15232 allocs/op
+BenchmarkResizeHistory-2                                  	     129	   1823176 ns/op	 2646147 B/op	   15272 allocs/op
+BenchmarkResizeHistory-2                                  	     130	   1811827 ns/op	 2643648 B/op	   15232 allocs/op
+BenchmarkResizeHistory-2                                  	     130	   1809358 ns/op	 2643648 B/op	   15232 allocs/op
+BenchmarkResizeHistory-2                                  	     130	   1808315 ns/op	 2643648 B/op	   15232 allocs/op
+BenchmarkSearchScrollback-2                               	     217	   1102796 ns/op	     276 B/op	       2 allocs/op
+BenchmarkSearchScrollback-2                               	     218	   1099962 ns/op	     276 B/op	       2 allocs/op
+BenchmarkSearchScrollback-2                               	     217	   1099722 ns/op	     276 B/op	       2 allocs/op
+BenchmarkSearchScrollback-2                               	     217	   1102608 ns/op	     276 B/op	       2 allocs/op
+BenchmarkSearchScrollback-2                               	     218	   1098031 ns/op	     276 B/op	       2 allocs/op
+BenchmarkSearchScrollback-2                               	     218	   1094946 ns/op	     276 B/op	       2 allocs/op
+BenchmarkSelectedText-2                                   	   23354	     10236 ns/op	    4864 B/op	       1 allocs/op
+BenchmarkSelectedText-2                                   	   23530	     10236 ns/op	    4864 B/op	       1 allocs/op
+BenchmarkSelectedText-2                                   	   23419	     10273 ns/op	    4864 B/op	       1 allocs/op
+BenchmarkSelectedText-2                                   	   23228	     10300 ns/op	    4864 B/op	       1 allocs/op
+BenchmarkSelectedText-2                                   	   23524	     10233 ns/op	    4864 B/op	       1 allocs/op
+BenchmarkSelectedText-2                                   	   23496	     10245 ns/op	    4864 B/op	       1 allocs/op
+BenchmarkWordBounds/default-2                             	 3293250	        70.56 ns/op	       0 B/op	       0 allocs/op
+BenchmarkWordBounds/default-2                             	 3500521	        68.93 ns/op	       0 B/op	       0 allocs/op
+BenchmarkWordBounds/default-2                             	 3434824	        69.17 ns/op	       0 B/op	       0 allocs/op
+BenchmarkWordBounds/default-2                             	 3449370	        69.24 ns/op	       0 B/op	       0 allocs/op
+BenchmarkWordBounds/default-2                             	 3494246	        68.77 ns/op	       0 B/op	       0 allocs/op
+BenchmarkWordBounds/default-2                             	 3473506	        68.68 ns/op	       0 B/op	       0 allocs/op
+BenchmarkWordBounds/custom-2                              	 4508900	        52.85 ns/op	       0 B/op	       0 allocs/op
+BenchmarkWordBounds/custom-2                              	 4521242	        52.52 ns/op	       0 B/op	       0 allocs/op
+BenchmarkWordBounds/custom-2                              	 4611630	        52.50 ns/op	       0 B/op	       0 allocs/op
+BenchmarkWordBounds/custom-2                              	 4540036	        52.50 ns/op	       0 B/op	       0 allocs/op
+BenchmarkWordBounds/custom-2                              	 4507592	        52.94 ns/op	       0 B/op	       0 allocs/op
+BenchmarkWordBounds/custom-2                              	 4585442	        54.37 ns/op	       0 B/op	       0 allocs/op
+BenchmarkWidth-2                                          	 5003343	        47.84 ns/op	       0 B/op	       0 allocs/op
+BenchmarkWidth-2                                          	 4905308	        48.75 ns/op	       0 B/op	       0 allocs/op
+BenchmarkWidth-2                                          	 4853133	        49.19 ns/op	       0 B/op	       0 allocs/op
+BenchmarkWidth-2                                          	 4870516	        49.22 ns/op	       0 B/op	       0 allocs/op
+BenchmarkWidth-2                                          	 4503904	        51.97 ns/op	       0 B/op	       0 allocs/op
+BenchmarkWidth-2                                          	 5005844	        48.21 ns/op	       0 B/op	       0 allocs/op
+PASS
+ok  	lithe.local/mottyterminal/internal/term	43.196s
