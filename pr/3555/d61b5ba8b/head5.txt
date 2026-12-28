@@ -1,0 +1,12 @@
+goos: darwin
+goarch: arm64
+pkg: github.com/1lck/Lithe-IDEA/desktop/internal/core
+cpu: Apple M5
+BenchmarkCoreCommand/GitBlame/2000lines-4         	       5	  78401458 ns/op	  798617 B/op	      59 allocs/op
+BenchmarkCoreCommand/GitBlame/2000lines-4         	       5	  82422817 ns/op	  797121 B/op	      38 allocs/op
+BenchmarkCoreCommand/GitBlame/2000lines-4         	       5	  84383433 ns/op	  795862 B/op	      34 allocs/op
+BenchmarkCoreCommand/GitBlame/2000lines-4         	       5	  83815833 ns/op	  797393 B/op	      41 allocs/op
+BenchmarkCoreCommand/GitBlame/2000lines-4         	       5	  79024867 ns/op	  796521 B/op	      41 allocs/op
+BenchmarkCoreCommand/GitBlame/2000lines-4         	       5	  81054025 ns/op	  796454 B/op	      40 allocs/op
+PASS
+ok  	github.com/1lck/Lithe-IDEA/desktop/internal/core	5.084s
