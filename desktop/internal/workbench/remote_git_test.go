@@ -579,6 +579,7 @@ type reconnectLogKernel struct {
 	failSelection   bool
 	discoveries     int
 	rootStatusReads int
+	firstRootStatus chan struct{}
 	history         []reconnectLogRead
 }
 
@@ -615,10 +616,30 @@ func (k *reconnectLogKernel) DiscoverWorkspaceRepositories(ctx context.Context, 
 	}, nil
 }
 
+// Deliberately start the new session's Git watch after the initial status
+// read. An immediate Started event can share the metadata debounce window
+// and would not exercise the extra refresh that covers the unwatched gap.
+func (k *reconnectLogKernel) RemoteRunWatch(ctx context.Context, session, root string, excludes []string, events core.RemoteWatchEvents) error {
+	if k.firstRootStatus != nil && session != k.firstSession && root == remoteTestFolder+"/.git" {
+		wait, cancel := context.WithTimeout(ctx, remoteWatchWaitLimit)
+		select {
+		case <-k.firstRootStatus:
+			cancel()
+		case <-wait.Done():
+			cancel()
+			return wait.Err()
+		}
+	}
+	return k.remoteHostKernel.RemoteRunWatch(ctx, session, root, excludes, events)
+}
+
 func (k *reconnectLogKernel) GitStatus(ctx context.Context, root string) (core.GitStatus, error) {
 	if root == k.workspaceRoot && logRemoteSession(ctx) != k.firstSession {
 		k.mu.Lock()
 		k.rootStatusReads++
+		if k.firstRootStatus != nil && k.rootStatusReads == 1 {
+			defer close(k.firstRootStatus)
+		}
 		k.mu.Unlock()
 	}
 	return k.remoteHostKernel.GitStatus(ctx, root)
@@ -711,6 +732,9 @@ func TestGitLogRestartsNestedHistoryAfterRemoteReconnect(t *testing.T) {
 				firstSession: firstSession, workspaceRoot: p.root, reconnectedRepo: test.reconnectedRepo,
 				failDiscovery: test.retryDiscovery, failSelection: test.retrySelection,
 			}
+			if test.watchRepository {
+				k.firstRootStatus = make(chan struct{})
+			}
 			h.app.kernel = k
 			h.app.loadNestedRepos(p)
 			h.await("the nested repository selected for Git Log", func() bool { return p.nested.logRepo == "nested" })
@@ -751,8 +775,7 @@ func TestGitLogRestartsNestedHistoryAfterRemoteReconnect(t *testing.T) {
 			wantDiscoveries := 1
 			wantStatusReads := 1
 			if test.watchRepository {
-				// Resolving Git metadata requests a status read, and the watch startup triggers
-				// another status read; repository discovery runs once and is cached across both.
+				// The delayed watch must refresh status again without rediscovering repositories.
 				wantStatusReads = 2
 			}
 			if test.retryDiscovery || test.retrySelection {
