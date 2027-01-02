@@ -1,0 +1,55 @@
+name: Remote watch order and Services
+on:
+  push:
+    branches: [codex/3677-watch-order-linux-diagnostic]
+permissions:
+  contents: read
+jobs:
+  check:
+    if: github.repository == 'Mucheen/Lithe-IDEA'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 40
+    env:
+      LITHE_DESKTOP_CORE_PROFILE: release
+      LITHE_CORE_PIN: '1'
+      CARGO_INCREMENTAL: '0'
+      CANDIDATE: f26e295c95d91a20c2fc6dfe917058161e58945e
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 4
+          persist-credentials: false
+      - name: Check the PR candidate and its exact base
+        run: |
+          test "$(git rev-parse HEAD^)" = "$CANDIDATE"
+          git switch --detach "$CANDIDATE"
+          test "$(git rev-parse HEAD^2^)" = 1830e36f8716f264087bcd7837043169342d55e1
+          git diff --stat HEAD^2^ HEAD
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: desktop/go.mod
+          cache: false
+      - uses: dtolnay/rust-toolchain@1.100.0
+      - name: Stage pinned release Core
+        run: |
+          stage=$(./scripts/desktop/desktop-go.sh --print-core-stage)
+          cat "$stage/identity.txt"
+          grep -Fx 'core-revision=c345ff1a949e1971b18353c7bd86e54bd51bb895' "$stage/identity.txt"
+      - name: Exercise Git reconnect, observation and Services with the race detector
+        run: |
+          ./scripts/desktop/desktop-go.sh test -race -tags=dev -count=3 -timeout=6m -v -run '^Test(GitLogRestartsNestedHistoryAfterRemoteReconnect|GitObservationBatchesPathsUntilClassification|RemoteWorkspaceTrustStartsGitOnTheHost|Services.*)$' ./internal/workbench | tee "$RUNNER_TEMP/observed.log"
+          for name in TestGitLogRestartsNestedHistoryAfterRemoteReconnect/watch-refreshes-current-trust TestServicesLargeGroupActions TestServicesRevealBeforeFirstPaint TestGitObservationBatchesPathsUntilClassification TestRemoteWorkspaceTrustStartsGitOnTheHost; do
+            test "$(grep -Fc -- "--- PASS: $name (" "$RUNNER_TEMP/observed.log")" = 3
+          done
+      - name: Measure both Services panel sizes on this exact commit
+        if: always() && !cancelled()
+        run: |
+          ./scripts/desktop/perf/workbench-bench.sh run --bench '^BenchmarkProjectPanels$/^Services$' --count 6 --benchtime 200ms --out "$GITHUB_WORKSPACE/.artifacts/workbench-perf/services.txt"
+          for action in Paint Scroll; do
+            for size in 1000 10000; do
+              test "$(grep -Ec "^BenchmarkProjectPanels/Services/$action/${size}rows(-[0-9]+)?[[:space:]]" .artifacts/workbench-perf/services.txt)" = 6
+            done
+          done
